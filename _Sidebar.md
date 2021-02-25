@@ -1,9 +1,9 @@
 ### [Home](Home.md)
 
 ### [Download and configuration](Download-and-configuration.md)
-1. [Download](Download-the-iAuditor-Exporter.md)
-2. [Configuration](Configure-the-iAuditor-Exporter.md)
-3. [Database support](Database-support.md)
+* [Download](Download-the-iAuditor-Exporter.md)
+* [Configuration](Configure-the-iAuditor-Exporter.md)
+* [Database support](Database-support.md)
 
 ### [Usage](iAuditor-Exporter-usage.md)
 * [Run the iAuditor Exporter](Run-the-iAuditor-Exporter.md)
