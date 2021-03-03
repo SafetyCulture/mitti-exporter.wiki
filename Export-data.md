@@ -1,0 +1,54 @@
+## Available export options
+
+The iAuditor Exporter can export the following data sets from your organization:
+
+> All data sets apart from `inspection report` and `inspection JSON` can be exported to CSV and SQL.
+
+|Data set|Description|
+|-----|-----|
+|Inspection report|Exports the inspection reports you have access to.|
+|Inspection JSON|Exports the inspections you have access to in JSON format.|
+|Inspections|Lists the inspections you have access to.|
+|Inspection items|Exports the inspection data you have access to.|
+|Templates|Lists templates you have access to.|
+|Template permissions|Lists the access level users and/or groups have over each template you have access to.|
+|Sites|Lists the sites in your organization.|
+|Users (requires the ["User Management" permission](https://help.safetyculture.com/en_us/1064273113-Hyv7g_tVv))|Lists the users in your organization.|
+|Groups (requires the ["Group Management" permission](https://help.safetyculture.com/en_us/1064273113-Hyv7g_tVv))|Lists the groups in your organization.|
+|Group users (requires the ["Group Management" permission](https://help.safetyculture.com/en_us/1064273113-Hyv7g_tVv))|Lists the users for each group.|
+|Schedules|Lists the schedules you have access to.|
+|Schedule assignees|Lists the assignees for each schedule you have access to.|
+|Schedule occurences|Lists the completion history for schedules you have access to.|
+|Actions|Lists the actions in your organization.|
+|Action assignees|Lists the assignees for each action.|
+
+If you want to see the schema for each data set for CSV an SQL exports, run the following command line:<br>`/.iauditor-exporter schema`
+
+You can also [check out each data set](https://github.com/SafetyCulture/iauditor-exporter/wiki/Understand-the-data) in detail to understand what each column's data means.
+
+Please note that by default, the iAuditor Exporter exports all available data sets for CSV and SQL exports. However, you can [customize `export.tables` field in the configuration file](https://github.com/SafetyCulture/iauditor-exporter/wiki/Configure-the-iAuditor-Exporter#configuration-options) to specify what you want to export.
+
+## Export data
+
+Each time you run an export, remember to navigate to the directory or folder where you stored the iAuditor Exporter. Learn how to change directory or folder using command lines on [Windows](https://docs.microsoft.com/windows-server/administration/windows-commands/cd) and [macOS](https://github.com/0nn0/terminal-mac-cheatsheet#core-commands).
+
+### Export to CSV and SQL
+
+* Run the following command line to export data to CSV:<br>`./iauditor-exporter csv`
+* Run the following command line to export data to CSV:<br>`./iauditor-exporter sql`
+
+If you want to export inspection media as well, [update the flag for `export.media` to `true` in the configuration file](https://github.com/SafetyCulture/iauditor-exporter/wiki/Configure-the-iAuditor-Exporter#configuration-options). Alternatively, you can export with media by supplying the media flag in the command line. For example:
+* **CSV**: `./iauditor-exporter csv --export-media`
+* **SQL**: `./iauditor-exporter sql --export-media`
+
+### Export to PDF and Word
+
+Please note that the format needs to be specified in the [configuration file](https://github.com/SafetyCulture/iauditor-exporter/wiki/Configure-the-iAuditor-Exporter#configuration-options).
+
+Run the following command line to export inspection reports:<br>`./iauditor-exporter report`
+
+Alternatively, you can export with media by supplying the media flag in the command line. For example:
+* **CSV**: `./iauditor-exporter csv --export-media`
+* **SQL**: `./iauditor-exporter sql --export-media`
+
+### Export to JSON

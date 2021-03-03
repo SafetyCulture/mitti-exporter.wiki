@@ -11,7 +11,7 @@
   * **access_token**: Input your [iAuditor API token](https://help.safetyculture.com/en_us/1063650457-rkCBKDK4P).
   * **modified_after**: Specify the date and time to start inspection exports from, based on the date inspections are modified, in Coordinated Universal Time (UTC). This field supports [multiple date and time formats](#exportmodified_after).
 6. Save the changes to the configuration file. You can check out [all configuration options](#) on this page.
-7. Proceed to [run the iAuditor Exporter](https://github.com/SafetyCulture/iauditor-exporter/wiki/Run-the-iAuditor-Exporter).
+7. Proceed to [run the iAuditor Exporter](https://github.com/SafetyCulture/iauditor-exporter/wiki/Export-data).
 
 ***
 
@@ -74,7 +74,7 @@ The following table outlines each configuration field's purpose and accepted val
 |export.modified_after|The timestamp in Coordinated Universal Time (UTC) to start inspections and actions exports. This field accepts multiple date formats. If you want to export all time data from your organization, leave the default setting.|`2006-01-02T15:04:05.000Z`<br>`Mon, 02 Jan 2006 15:04:05 MST`<br>`02 Jan 06 15:04 MST`<br>`Monday, 02-Jan-06 15:04:05 MST`<br>`Mon Jan 2 15:04:05 2006`<br>`Mon Jan 2 15:04:05 MST 2006`<br>`2006-01-02`<br>`02 Jan 2006`|`""`|
 |export.path|The absolute or relative path to save exported data. This applies to all formats except for SQL.|`C:\Documents\iAuditor\`|`./export/`|
 |export.site.include_deleted|The flag to include or not include deleted sites in sites table exports.|`true` or `false`|`false`|
-|export.tables|The CSV and/or SQL tables to export. By default, the iAuditor Exporter exports [all data set tables](https://github.com/SafetyCulture/iauditor-exporter/wiki/Run-the-iAuditor-Exporter), unless specified.|`[inspections,inspection_items]`|`[]`|
+|export.tables|The CSV and/or SQL tables to export. By default, the iAuditor Exporter exports [all data set tables](https://github.com/SafetyCulture/iauditor-exporter/wiki/Export-data), unless specified.|`[inspections,inspection_items]`|`[]`|
 |export.template_ids|The template IDs to filter by for inspections and schedules export.|`["template_0dda96ce...802197ea","template_89e72faa...bd30f88c"]`|`[]`|
 |report.format|The format for inspection report exports.|`["PDF"]` or `["WORD"]` or `["PDF","WORD"]`|`[]`|
 |report.preference_id|The [Report Preference](https://help.safetyculture.com/en_us/1064174422-BkeAqPF4D) to apply for PDF and Word inspection reports. Please note that only Report Preferences for all templates can be used. Learn how to [retrieve preference IDs](https://developer.safetyculture.io/#search-report-preferences).|`"22af6c2b-e279-40b1-874f-0a4340930b6f"`|`""`|
