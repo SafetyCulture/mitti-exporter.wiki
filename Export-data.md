@@ -47,8 +47,10 @@ Please note that the format needs to be specified in the [configuration file](ht
 
 Run the following command line to export inspection reports:<br>`./iauditor-exporter report`
 
-Alternatively, you can export with media by supplying the media flag in the command line. For example:
-* **CSV**: `./iauditor-exporter csv --export-media`
-* **SQL**: `./iauditor-exporter sql --export-media`
+Alternatively, you can export inspection reports to PDF or Word by supplying the format flag in the command line. Please note that both format flags need to be entered in the uppercase: `PDF` and `WORD`. For example:
+* **PDF**: `./iauditor-exporter report --format PDF`
+* **Word**: `./iauditor-exporter report --format WORD`
 
 ### Export to JSON
+
+Run the following command line to export inspection JSON:<br>`./iauditor-exporter inspection-json`
