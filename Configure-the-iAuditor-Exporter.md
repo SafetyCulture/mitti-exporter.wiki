@@ -2,8 +2,15 @@
 2. In your command line window, navigate to the location where you stored the iAuditor Exporter. Learn how to change directory or folder using command lines on [Windows](https://docs.microsoft.com/windows-server/administration/windows-commands/cd) and [macOS](https://github.com/0nn0/terminal-mac-cheatsheet#core-commands).
 3. Run the following command line:
   `./iauditor-exporter configure`
-  If you’re running macOS, you may come across the following error message: “iauditor-exporter” cannot be opened because the developer cannot be verified. You can go to your Mac’s System Preferences > Security & Privacy > General settings to **Allow Anyway**, then retry the command line and click **Open** in the pop-up window.
-  ![allow-iauditor-exporter](https://cdn.kustomerhostedcontent.com/media/5f43d9f2d8e9a40019dc913b/50d98610748bf23c5822cfb7b8b303f9.png)
+    <details>
+      <summary>macOS users</summary>
+
+    If you’re running macOS, you may come across the following error message: “iauditor-exporter” cannot be opened because the developer cannot be verified. You can go to your Mac’s System Preferences > Security & Privacy > General settings to **Allow Anyway**, then retry the command line and click **Open** in the pop-up window.
+
+    ![allow-iauditor-exporter](https://cdn.kustomerhostedcontent.com/media/5f43d9f2d8e9a40019dc913b/50d98610748bf23c5822cfb7b8b303f9.png)
+  
+    </details>
+
 4. Run the following command line:
   `open iauditor-exporter.yaml`
   This opens the configuration file for the iAuditor Exporter.
