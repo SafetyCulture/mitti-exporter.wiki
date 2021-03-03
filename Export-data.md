@@ -22,11 +22,11 @@ The iAuditor Exporter can export the following data sets from your organization:
 |Actions|Lists the actions in your organization.|`actions`|
 |Action assignees|Lists the assignees for each action.|`action_assignees`|
 
-The format keys can be used to specify the data set tables to export. If you want to see the schema for each data set for CSV an SQL exports, run the following command line:<br>`/.iauditor-exporter schema`
+The format keys can be used to specify the data set tables to export. If you want to see the schema for each data set for CSV and SQL exports, run the following command line:<br>`/.iauditor-exporter schema`
 
 You can also [check out each data set](https://github.com/SafetyCulture/iauditor-exporter/wiki/Understand-the-data) in detail to understand what each column's data means.
 
-Please note that by default, the iAuditor Exporter exports all available data sets for CSV and SQL exports. However, you can [customize `export.tables` field in the configuration file](https://github.com/SafetyCulture/iauditor-exporter/wiki/Configure-the-iAuditor-Exporter#configuration-options) to specify what you want to export.
+Please note that by default, the iAuditor Exporter exports all available data sets for CSV and SQL exports. However, you can [customize the `export.tables` field in the configuration file](https://github.com/SafetyCulture/iauditor-exporter/wiki/Configure-the-iAuditor-Exporter#configuration-options) to specify what you want to export.
 
 ## Export data
 
@@ -47,7 +47,7 @@ Please note that the format needs to be specified in the [configuration file](ht
 
 Run the following command line to export inspection reports:<br>`./iauditor-exporter report`
 
-Alternatively, you can export inspection reports to PDF or Word by supplying the format flag in the command line. Please note that both format flags need to be entered in the uppercase: `PDF` and `WORD`. For example:
+Alternatively, you can export inspection reports to PDF or Word by supplying the format flag in the command line. Please note that both format flags need to be entered in uppercase: `PDF` and `WORD`. For example:
 * **PDF**: `./iauditor-exporter report --format PDF`
 * **Word**: `./iauditor-exporter report --format WORD`
 
