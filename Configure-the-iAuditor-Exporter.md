@@ -8,15 +8,15 @@
     If you’re running macOS, you may come across the following error message: “iauditor-exporter” cannot be opened because the developer cannot be verified. You can go to your Mac’s System Preferences > Security & Privacy > General settings to **Allow Anyway**, then retry the command line and click **Open** in the pop-up window.
 
     ![allow-iauditor-exporter](https://cdn.kustomerhostedcontent.com/media/5f43d9f2d8e9a40019dc913b/50d98610748bf23c5822cfb7b8b303f9.png)
-  
+
     </details>
 
 4. Run the following command line:
   `open iauditor-exporter.yaml`
   This opens the configuration file for the iAuditor Exporter.
 5. For a basic configuration, update the following fields:
-  * **access_token**: Input your [iAuditor API token](https://help.safetyculture.com/en_us/1063650457-rkCBKDK4P).
-  * **modified_after**: Specify the date and time to start inspection exports from, based on the date inspections are modified, in Coordinated Universal Time (UTC). This field supports [multiple date and time formats](#exportmodified_after).
+   * **access_token**: Input your [iAuditor API token](https://help.safetyculture.com/en_us/1063650457-rkCBKDK4P).
+   * **modified_after**: Specify the date and time to start inspection exports from, based on the date inspections are modified, in Coordinated Universal Time (UTC). This field supports [multiple date and time formats](#exportmodified_after).
 6. Save the changes to the configuration file. You can check out [all configuration options](#) on this page.
 7. Proceed to [run the iAuditor Exporter](https://github.com/SafetyCulture/iauditor-exporter/wiki/Export-data).
 
