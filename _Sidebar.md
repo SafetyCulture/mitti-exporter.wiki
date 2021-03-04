@@ -12,7 +12,7 @@
 * [Data columns](https://github.com/SafetyCulture/iauditor-exporter/wiki/Data-columns)
   * [Inspections](https://github.com/SafetyCulture/iauditor-exporter/wiki/Inspections-data-sets)
   * [Templates](https://github.com/SafetyCulture/iauditor-exporter/wiki/Templates-data-sets)
-  * [Organization](https://github.com/SafetyCulture/iauditor-exporter/wiki/Organizatioin-data-sets)
+  * [Organization](https://github.com/SafetyCulture/iauditor-exporter/wiki/Organization-data-sets)
   * [Schedules](https://github.com/SafetyCulture/iauditor-exporter/wiki/Schedules-data-sets)
   * [Actions](https://github.com/SafetyCulture/iauditor-exporter/wiki/Actions-data-sets)
 * [Database model](https://github.com/SafetyCulture/iauditor-exporter/wiki/Database-model)
