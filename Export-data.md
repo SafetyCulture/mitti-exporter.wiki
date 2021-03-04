@@ -32,6 +32,8 @@ Please note that by default, the iAuditor Exporter exports all available data se
 
 Each time you run an export, remember to navigate to the directory or folder where you stored the iAuditor Exporter. Learn how to change directory or folder using command lines on [Windows](https://docs.microsoft.com/windows-server/administration/windows-commands/cd) and [macOS](https://github.com/0nn0/terminal-mac-cheatsheet#core-commands).
 
+If you encounter an error when running the iAuditor Exporter, you may be able to [refer to the error code and message](https://github.com/SafetyCulture/iauditor-exporter/wiki/Errors) to resolve the error yourself.
+
 ### Export to CSV and SQL
 
 * Run the following command line to export data to CSV:<br>`./iauditor-exporter csv`
