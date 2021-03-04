@@ -22,7 +22,7 @@ The iAuditor Exporter can export the following inspection-related data sets:
 |template_id|The unique identifier of an inspection's template.|`template_71614857...02eb3130`|`string`|
 |template_name|The name or title of an inspection's template.|`Health & Safety Inspection Report`|`string`|
 |template_author|The username of an inspection's template author.|`Jack Han`|`string`|
-|site_id|The unique identifier of an [inspection's site](https://support.safetyculture.com/team-management/add-sites-to-your-organization/).|`location_359a89f9...1ae20ff2`|`string`|
+|site_id|The unique identifier of an [inspection's site](https://support.safetyculture.com/team-management/add-sites-to-your-organization/). You can refer to your [sites data set table](https://github.com/SafetyCulture/iauditor-exporter/wiki/Organization-data-sets#sites) to find out each site's label.|`location_359a89f9...1ae20ff2`|`string`|
 |date_started|The date and time an inspection was created in Coordinated Universal Time (UTC).<br><br>Please note that this may differ at times from the actual starting date and time for an inspection, such as when an inspection is created via our public API, then subsequently edited and completed by a user. For this reason, we recommend that you use the `conducted_on` column to track inspections' starting date and time.|`2021-03-03T10:48:25.064Z`|`datetime`|
 |date_completed|The date and time an inspection was completed in Coordinated Universal Time (UTC).<br><br>Please note that a completed inspection can be completed again, which would update the date completed value.|`2021-03-03T12:58:23.011Z`|`datetime`|
 |date_modified|The date and time an inspection was last modified in Coordinated Universal Time (UTC).<br><br>Please note that an inspection's date modified value updates whenever the inspection is edited.|`2021-03-03T12:58:23.011Z`|`datetime`|
@@ -43,10 +43,10 @@ The iAuditor Exporter can export the following inspection-related data sets:
 
 |Column|Description|Example|SQL data type|
 |-----|-----|-----|-----|
-|id|The unique identifiers of an item and the inspection its part of, separated by an underscore (`_`).|`audit_a5450a00...8c301490_079f6f6b-...-3ec5941a7491`|`string`|
+|id|The unique identifiers of an item and the inspection its part of, separated by an underscore (`_`). Keep in mind that an `item_id` is only unique to the template, so this column can be used to make each `item_id` unique to each inspection.|`audit_a5450a00...8c301490_079f6f6b-...-3ec5941a7491`|`string`|
 |item_id|The unique identifier of an item.|`079f6f6b-...-3ec5941a7491`|`string`|
 |audit_id|The unique identifier of an inspection.|`audit_a5450a00...8c301490`|`string`|
-|item_index|This column helps sort inspections into the order they're conducted in with a numerical index. The number runs from `1` up until the last question of an inspection, then resets for the next inspection.<br><br>To use this column for sorting, first sort by `audit_id`, then by `item_index`.|`12`|`string`|
+|item_index|This column helps sort inspections into the order they're conducted in with a numerical index. The number runs from `1` up until the last question of an inspection, then resets for the next inspection.<br><br>To use this column for sorting, first sort by `audit_id`, then by `item_index`.|`12`|`integer`|
 |template_id|The unique identifier of an inspection's template.|`template_71614857...02eb3130`|`string`|
 |parent_id|The unique identifier of an item's parent item. Please note that a page or `section` item's `parent_id` is the same as its `item_id`. |`079f6f6b-...-3ec5941a7491`|`string`|
 |created_at|The date and time an inspection was first synced or created on the SafetyCulture server in Coordinated Universal Time (UTC).|`2021-03-03T10:48:25.064Z`|`datetime`|
@@ -55,14 +55,14 @@ The iAuditor Exporter can export the following inspection-related data sets:
 |type|The item type of an item. Please note that in some cases, the `type` value of an item may change if the item is modified. For example:<br><br>A `question` becomes `list` if the associated response set has more than five responses and/or has at least one response that contains 30 or more characters.|`question`<br>`list`<br>`media`<br>`signature`<br>`slider`<br>`text`<br>`textsingle`<br>`address`<br>`checkbox`<br>`datetime`<br>`drawing`<br>`category`<br>`section`<br>`smartfield`<br>`information`<br>`dynamicfield`<br>`element`<br>`primeelement`|`string`|
 |category|The label of an item's parent section or page.|`Title Page`|`string`|
 |category_id|The unique identifier of an item's immediate parent section or page. For example, if an item is not part of a section, then its `category_id` is the page's `item_id`.|`079f6f6b-...-3ec5941a7491`|`string`|
-|parent_ids|The unique identifiers of an item's parent items. For example, an item can be part of a section that's on an inspection page, meaning its `parent_ids` are the `item_id`s of both the page and the section, separated by commas.|`22afcd64-...-3fe37c0229f9,079f6f6b-...-3ec5941a7491`|`string`|
+|parent_ids|The unique identifiers of an item's parent items. Each cell is a comma separated list of all the `item_id`s a given item is nested under. For example, an item can be part of a section that's on an inspection page, meaning its `parent_ids` are the `item_id`s of both the page and the section, separated by commas.|`22afcd64-...-3fe37c0229f9,079f6f6b-...-3ec5941a7491`|`string`|
 |label|The label of an item|`Has top management taken accountability for the effectiveness of the QMS?`|`string`|
-|response|The label of a multiple-choice question's response.|`Yes`|`string`|
+|response|The label of a multiple-choice question's response. Please note that this populates only when an item has a response.|`Yes`|`string`|
 |response_id|The unique identifier of a multiple-choice question's response.|`060ace00-1f61-468e-9c42-918fa93badcf`|`string`|
 |response_set_id|The unique identifier of a multiple-choice question's response set, including both [custom response sets](https://help.safetyculture.com/en_us/1255277532-H19tdtVw) and [Global Response Sets](https://help.safetyculture.com/en_us/1064273140-B1GTmOFNw).|`c6c011ed-4ade-460d-a04b-da730834b667`|`string`|
 |is_failed_response|The indicator for whether a question has received a failed response or not. iAuditor allows responses to be [marked as failed](https://help.safetyculture.com/en_us/1064142118-SkE5mOtNv) so that they can be flagged for analytics purposes and more.|`TRUE` or `FALSE`|`boolean`|
 |comment|The notes added to an item. iAuditor allows users to add notes to questions as comments.|`This is a note.`|`string`|
-|media_hypertext_reference|The API endpoint of an item's media attachment. You can make `GET` API requests to download media attachments.|`https://api.safetyculture.io/audits/audit_a5450a00...8c301490/media/3d7cef18-...434655b5`|`string`|
+|media_hypertext_reference|The API endpoints of an item's media attachments. Each cell is a comma separated list of all media attachments connected to an item. You can make `GET` API requests to download media attachments.|`https://api.safetyculture.io/audits/audit_a5450a00...8c301490/media/3d7cef18-...434655b5`|`string`|
 |score|The score achieved for an inspection.|`90`|`float`|
 |max_score|The maximum achievable score for an inspection|`100`|`float`|
 |score_percentage|The score percentage achieved for an inspection. The percentage is represented in full, so 100% is shown as 100. Depending on the tool you use, you may want to divide this column by 100 to render the data as percentages.|`90`|`float`|
