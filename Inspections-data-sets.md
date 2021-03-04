@@ -1,316 +1,72 @@
-## Inspections
+The iAuditor Exporter can export the following inspection-related data sets:
+* [Inspections](#Inspections): Lists the inspections you have access to.
+* [Inspection items](#Inspection-items): Exports the inspection data you have access to.
 
-### Inspections
+***
+
+## Inspections
 
 |Column|Description|Example|SQL data type|
 |-----|-----|-----|-----|
-|audit_id||||
-|name||||
-|archived||||
-|owner_name||||
-|owner_id||||
-|author_name||||
-|author_id||||
-|score||||
-|max_score||||
-|score_percentage||||
-|duration||||
-|template_id||||
-|template_name||||
-|template_author||||
-|site_id||||
-|date_started||||
-|date_completed||||
-|date_modified||||
-|created_at||||
-|modified_at||||
-|exported_at||||
-|document_no||||
-|prepared_by||||
-|location||||
-|conducted_on||||
-|personnel||||
-|client_site||||
-|latitude||||
-|longitude||||
-|web_report_link||||
-|audit_id||||
-
-
-### Inspection items
-
-## SortingIndex
-
-This column helps sort inspections into the order they're conducted in with a numerical index. The number runs from 1 up until the last question of an inspection, then resets for the next inspection.
-
-To use this column for sorting, you need to first sort by `AuditID`, then by `SortingIndex`.
-
-## ItemType
-
-The data item type in each row, including the following possible values.
-
-| Question types | Organizational elements | Repeat section-related elements |
-| --- | --- | --- |
-| `question`<br/>`list`<br/>`media`<br/>`signature`<br/>`slider`<br/>`text`<br/>`textsingle`<br/>`address`<br/>`checkbox`<br/>`datetime`<br/>`drawing` | `category`<br/>`section`<br/>`smartfield`<br/>`information` | `dynamicfield`<br/>`element`<br/>`primeelement` |
-
-Please note that in some cases, the ItemType for an item may change if the question is modified.
-* A `question` would become a `list` if the associated response set is updated meets the following conditions.
-  * Has more than 5 responses.
-  * At least one response has 30 or more characters.
-* A `text` would become `textsingle` if the text answer item's format is updated from "Paragraph" to "Short answer".
-
-## Label
-
-The label of an item, including questions, sections, and pages.
-
-If an item is reworded, newly conducted inspections will have the new labels, so please be mindful when filtering by the label.
-
-## Response
-
-The responses that were given to an inspection question item.
-
-## Comment
-
-The notes that are added to a question item. iAuditor allows users to add notes to questions as comments. Visualizations like Word Clouds may be a good choice with these or picking out keywords.
-
-## MediaHypertextReference
-
-The unique identifier of any media files that are attached to a question item. Each unique identifier or `media_id` is logged with the file extension, which can be used to reference the actual files as well if you've exported to media.
-
-If you want to [make API calls](https://developer.safetyculture.io/#get-media) to the `media_id`, make sure to split the column first and remove the file extension.
-
-## Latitude
-
-The latitude coordinates of a location question item.
-
-## Longitude
-
-The longitude coordinates of a location question item.
-
-## ItemScore
-
-The score that was achieved for a question item.
-
-SQL data type: `Float`
-
-## ItemMaxScore
-
-The maximum achievable score for a question item.
-
-SQL data type: `Float`
-
-## ItemScorePercentage
-
-The score percentage achieved for a question item. The percentage is represented in full, so 100% is shown as 100. Depending on the tool you use, you may want to divide this column by 100 to render it as a percentage.
-
-SQL data type: `Float`
-
-## Mandatory
-
-The indicator for whether a question item is mandatory or not. iAuditor allows users to mark a question item as mandatory so that it must be completed before the inspection can be marked as complete.
-
-`True` indicates the question is mandatory and `False` indicates the question is not mandatory.
-
-SQL data type: `Boolean`
-
-## FailedResponse
-
-The indicator for whether a question has received a failed response or not. iAuditor allows users to mark specific responses as failed responses so that it can be flagged for analytics purposes and more.
-
-`True` indicates the response given is a failed response and `False` indicates the response given is not a failed response.
-
-SQL data type: `Boolean`
-
-## Inactive
-
-The indicator for whether an item is inactive or not. This could include questions that are nested under [Logic fields](https://help.safetyculture.com/1063912808-Hyoj7dFEP), where question items that are nested would be inactive if the condition is not satisfied.
-
-`True` indicates the item is inactive and `False` indicates the item is active.
-
-SQL data type: `Boolean`
-
-## ItemID
-
-The unique identifier of an item, including questions, sections, and pages.
-
-Please note that item IDs are unique within each inspection. The ID is inherited from the template, meaning questions can have the same item ID across inspections conducted from the same template.
-
-SQL note: Forms part of the Primary Key in SQL.
-
-## DatePK
-
-The date, presented in the [Unix Epoch format](https://www.unixtimestamp.com/index.php), which is used as part of three primary key columns with `AuditID` and `ItemID`. Check out the [database model](https://github.com/jackihann/iauditor-exporter/wiki/Database-model#primary-keys) for more information.
-
-Please note that this column is only present in the SQL output and is not required or included in the CSV output.
-
-SQL note: Forms part of the Primary Key in SQL.
-
-## ResponseID
-
-The unique identifier of a response, either from a customer response set or a Global Response Set.
-
-Please note that response IDs are unique within each inspection. If you want to track a particular response, we recommend that you track the ID as this avoids any issues should the response label ever be changed.
-
-If you want to track a particular response, tracking the ID is usually more robust as it avoids any issues should someone rename a response.
-
-## ParentID
-
-The unique identifier of an item's parent item. All items, except for the top item, have a parent ID that indicates which item the current item proceeds.
-
-Traversing the `ItemID` to `ParentID` chain can help make sense of how a particular inspection is conducted.
-
-## AuditOwner
-
-The name of the user who currently owns the inspection.
-
-## AuditAuthor
-
-The name of the user who originally started the inspection.
-
-## AuditOwnerID
-
-The unique identifier of the user who currently owns the inspection.
-
-## AuditAuthorID
-
-The unique identifier of the user who originally started the inspection.
-
-## AuditName
-
-The name or title of an inspection. You can [customize the inspection title format in iAuditor](https://help.safetyculture.com/1286768606-Sk1GuF4D).
-
-## AuditScore
-
-The score that was achieved for an inspection.
-
-SQL data type: `Float`
-
-## AuditMaxScore
-
-The maximum achievable score for an inspection.
-
-SQL data type: `Float`
-
-## AuditScorePercentage
-
-The score percentage achieved for an inspection. The percentage is represented in full, so 100% is shown as 100. Depending on the tool you use, you may want to divide this column by 100 to render it as a percentage.
-
-SQL data type: `Float`
-
-## AuditDuration
-
-The time that was taken to conduct an inspection, recorded in seconds.
-
-Please note that [inspection duration is only recorded on the iAuditor mobile app](https://help.safetyculture.com/1478688895-SJDXSvtVw).
-
-## DateStarted
-
-The date and time the inspection was created, presented in Coordinated Universal Time (UTC).
-
-Keep in mind that this is the date and time the inspection was created in iAuditor. In most cases, this matches the date and time the inspection was started. However, this may sometimes appear different if an inspection was, for example, created via our public API, then subsequently edited and completed by a user. For this reason, we recommend that you use `ConductedOn` to track inspections' starting date and time.
-
-## DateCompleted
-
-The date and time the inspection was completed, presented in Coordinated Universal Time (UTC).
-
-Keep in mind that a completed inspection can be completed again, which would update the date completed.
-
-## DateModified
-
-The date and time the inspection was last modified, presented in Coordinated Universal Time (UTC).
-
-Keep in mind that the date modified updates whenever an inspection is edited.
-
-## AuditID
-
-The unique identifier of an inspection.
-
-Audit IDs are unique across the entire iAuditor platform, not just your own organization, and cannot be changed.
-
-SQL note: Forms part of the Primary Key in SQL.
-
-## TemplateID
-
-The unique identifier of a template.
-
-Template IDs are unique across the entire iAuditor platform, not just your own organization, and cannot be changed.
-
-## TemplateName
-
-The name of the template that was used to conduct an inspection.
-
-## TemplateAuthor
-
-The name of the user who created the template.
-
-## TemplateAuthorID
-
-The unique identifier of the user who created the template.
-
-## ItemCategory
-
-The label of the parent section or page. A question item in a template can be nested inside either a section(`category`) or a page(`section`). For each question item in an inspection, you can traverse the `ItemID` to `ParentID` chain until you find an item type of either `category` or `section`.
-
-This column can be incredibly useful for grouping data together. You may need to work with users who create templates to ensure questions are nested effectively to give the required `ItemCategory`.
-
-## RepeatingSectionParentID
-
-The item ID that all questions within a Repeat section(`dynamicfield`) have in common. iAuditor users can create [Repeat sections](https://help.safetyculture.com/1064043967-SJKkM_FNv) within templates, for scenarios where the same set of questions may need to be repeated and answered multiple times within a single inspection.
-
-If you're working with Repeat sections, you may want to group the data in this column. This column appears blank for question items that are not part of Repeat sections.
-
-## DocumentNo
-
-The document number of an inspection. iAuditor users can [set up document numbers within templates](https://help.safetyculture.com/1064470069-Sk8Bf_YVD) to automatically generate incremental document numbers for each new inspection.
-
-## ConductedOn
-
-The date and time the inspection was started, presented in Coordinated Universal Time (UTC).
-
-Keep in mind that this field assumes the template uses the **Inspection date** response type in the Title Page, which determines when an inspection is conducted. By default, this field auto-populates at the start of inspections with the current date and time. However, as this is a type of question, a user can select any date and time during an inspection.
-
-SQL data type: `DateTime`
-
-## PreparedBy
-
-The name of the user who originally started the inspection.
-
-Keep in mind that this field assumes the template uses the **Person** response type in the Title Page. By default, this field auto-populates at the start of inspections with the name of the inspection author. However, as this is a type of question, a user can type in any text during an inspection.
-
-## Location
-
-The location address and coordinates of an inspection.
-
-Keep in mind that this field assumes the template uses the **Inspection location** response type in the Title Page. By default, this field auto-populates at the start of inspections with the current location of the device (location services permission required). However, as this is a type of question, a user can type in any address and coordinates during an inspection.
-
-## Personnel
-
-This is an old field from an older version of the iAuditor Template Editor. You may see data in this column if you're exporting data from an organization created before late-2019.
-
-## ClientSite
-
-This is an old field from an older version of the iAuditor Template Editor. You may see data in this column if you're exporting data from an organization created before late-2019.
-
-## AuditSite
-
-The selected site of an inspection. The [iAuditor Sites feature](https://support.safetyculture.com/team-management/add-sites-to-your-organization/) is a great way to group data.
-
-Keep in mind that sites can be renamed by administrators, so the data can change in these scenarios.
-
-## AuditArea
-
-The area of an inspection's selected site. The [iAuditor Sites feature](https://support.safetyculture.com/team-management/add-sites-to-your-organization/) is a great way to group data.
-
-## AuditRegion
-
-The region of an inspection's selected site. The [iAuditor Sites feature](https://support.safetyculture.com/team-management/add-sites-to-your-organization/) is a great way to group data.
-
-## Archived
-
-The indicator for whether an inspection is archived or not.
-
-Please note that archiving an inspection updates the inspection's `modified_at` timestamp, which sets the iAuditor Exporter tool to download the inspection along with its new archived status.
-
-`True` indicates the inspection is archived and `False` indicates the inspection is not archived.
-
-SQL data type: `Boolean`
+|audit_id|The unique identifier of an inspection.|`audit_a5450a00...8c301490`|`string`|
+|name|The [name or title](https://help.safetyculture.com/en_us/1064470069-Sk8Bf_YVD) of an inspection|`3 Mar 2021 / Jack Han`|`string`|
+|archived|The indicator for whether an inspection is archived or not.|`TRUE` or `FALSE`|`boolean`|
+|owner_name|The username of an inspection's owner.|`Jack Han`|`string`|
+|owner_id|The unique identifier of an inspection owner's account.|`user_4dc2e6b1...f0898faa`|`string`|
+|author_name|The username of an inspection' author.|`John Smith`|`string`|
+|author_id|The unique identifier of an inspection author's account.|`user_f9a117f8...6a733b3a`|`string`|
+|score|The score achieved for an inspection.|`90`|`float`|
+|max_score|The maximum achievable score for an inspection|`100`|`float`|
+|score_percentage|The score percentage achieved for an inspection. The percentage is represented in full, so 100% is shown as `100`. Depending on the tool you use, you may want to divide this column by 100 to render the data as percentages.|`90`|`float`|
+|duration|The time taken to conduct an inspection, represented in seconds. Please note that [inspection duration is only recorded on the iAuditor mobile app](https://help.safetyculture.com/1478688895-SJDXSvtVw).|`240`|`string`|
+|template_id|The unique identifier of an inspection's template.|`template_71614857...02eb3130`|`string`|
+|template_name|The name or title of an inspection's template.|`Health & Safety Inspection Report`|`string`|
+|template_author|The username of an inspection's template author.|`Jack Han`|`string`|
+|site_id|The unique identifier of an [inspection's site](https://support.safetyculture.com/team-management/add-sites-to-your-organization/).|`location_359a89f9...1ae20ff2`|`string`|
+|date_started|The date and time an inspection was created in Coordinated Universal Time (UTC).<br><br>Please note that this may differ at times from the actual starting date and time for an inspection, such as when an inspection is created via our public API, then subsequently edited and completed by a user. For this reason, we recommend that you use the `conducted_on` column to track inspections' starting date and time.|`2021-03-03T10:48:25.064Z`|`datetime`|
+|date_completed|The date and time an inspection was completed in Coordinated Universal Time (UTC).<br><br>Please note that a completed inspection can be completed again, which would update the date completed value.|`2021-03-03T12:58:23.011Z`|`datetime`|
+|date_modified|The date and time an inspection was last modified in Coordinated Universal Time (UTC).<br><br>Please note that an inspection's date modified value updates whenever the inspection is edited.|`2021-03-03T12:58:23.011Z`|`datetime`|
+|created_at|The date and time an inspection was first synced or created on the SafetyCulture server in Coordinated Universal Time (UTC).|`2021-03-03T10:48:25.064Z`|`datetime`|
+|modified_at|The date and time an inspection was last synced or modified on the SafetyCulture server in Coordinated Universal Time (UTC).|`2021-03-03T12:58:23.011Z`|`datetime`|
+|exported_at|The date and time the inspections data set table was exported via the iAuditor Exporter in the local timezone.|`2021-03-04T13:06:29.599871+11:00`|`datetime`|
+|document_no|The [document number](https://help.safetyculture.com/en_us/1064470069-Sk8Bf_YVD) of an inspection.|`Han_002681`|`string`|
+|prepared_by|The username of an inspection's author.<br><br>Please note that this field assumes the template uses the ["Person" response type](https://help.safetyculture.com/en_us/1064470069-Sk8Bf_YVD), which auto-populates the response with an inspection's author. However, because this a type of question, a user can type in anything to replace the auto-populated name.|`John Smith`|`string`|
+|location|The location address and coordinates of an inspection.|`2 Lacey St, Surry Hills NSW 2010, Australia (-33.8858808, 151.2116917)`|`string`|
+|conducted_on|The date and time an inspection was started in Coordinated Universal Time (UTC).<br><br>Please note that this field assumes the template uses the ["Inspection date" response type](https://help.safetyculture.com/en_us/1064470069-Sk8Bf_YVD), which auto-populates the response with an inspection starting date and time. However, because this is a type of question, a user can select any date and time to replace the auto-populated value.|`2021-03-03T10:48:25.064Z`|`datetime`|
+|personnel|This is an old field from an older version of the iAuditor template editor. This column only populates if you've exported inspection data that was created prior to late-2019.|N/A|`string`|
+|client_site|This is an old field from an older version of the iAuditor template editor. This column only populates if you've exported inspection data that was created prior to late-2019.|N/A|`string`|
+|latitude|The latitude coordinates of an inspection's location.|`-33.8858808`|`string`|
+|longitude|The longitude coordinates of an inspection's location.|`151.2116917`|`string`|
+|web_report_link|The web app URL of an inspection's report. Please note that links in this column are not [public web report links](https://help.safetyculture.com/en_us/1063814672-BkzsulyUv).|`https://app.safetyculture.io/report/audit/audit_a5450a00...8c301490`|`string`|
+
+## Inspection items
+
+|Column|Description|Example|SQL data type|
+|-----|-----|-----|-----|
+|id|The unique identifiers of an item and the inspection its part of, separated by an underscore (`_`).|`audit_a5450a00...8c301490_079f6f6b-...-3ec5941a7491`|`string`|
+|item_id|The unique identifier of an item.|`079f6f6b-...-3ec5941a7491`|`string`|
+|audit_id|The unique identifier of an inspection.|`audit_a5450a00...8c301490`|`string`|
+|item_index|This column helps sort inspections into the order they're conducted in with a numerical index. The number runs from `1` up until the last question of an inspection, then resets for the next inspection.<br><br>To use this column for sorting, first sort by `audit_id`, then by `item_index`.|`12`|`string`|
+|template_id|The unique identifier of an inspection's template.|`template_71614857...02eb3130`|`string`|
+|parent_id|The unique identifier of an item's parent item. Please note that a page or `section` item's `parent_id` is the same as its `item_id`. |`079f6f6b-...-3ec5941a7491`|`string`|
+|created_at|The date and time an inspection was first synced or created on the SafetyCulture server in Coordinated Universal Time (UTC).|`2021-03-03T10:48:25.064Z`|`datetime`|
+|modified_at|The date and time an inspection was last synced or modified on the SafetyCulture server in Coordinated Universal Time (UTC).|`2021-03-03T12:58:23.011Z`|`datetime`|
+|exported_at|The date and time the inspection items data set table was exported via the iAuditor Exporter in the local timezone.|`2021-03-04T13:06:29.599871+11:00`|`datetime`|
+|type|The item type of an item. Please note that in some cases, the `type` value of an item may change if the item is modified. For example:<br><br>A `question` becomes `list` if the associated response set has more than five responses and/or has at least one response that contains 30 or more characters.|`question`<br>`list`<br>`media`<br>`signature`<br>`slider`<br>`text`<br>`textsingle`<br>`address`<br>`checkbox`<br>`datetime`<br>`drawing`<br>`category`<br>`section`<br>`smartfield`<br>`information`<br>`dynamicfield`<br>`element`<br>`primeelement`|`string`|
+|category|The label of an item's parent section or page.|`Title Page`|`string`|
+|category_id|The unique identifier of an item's immediate parent section or page. For example, if an item is not part of a section, then its `category_id` is the page's `item_id`.|`079f6f6b-...-3ec5941a7491`|`string`|
+|parent_ids|The unique identifiers of an item's parent items. For example, an item can be part of a section that's on an inspection page, meaning its `parent_ids` are the `item_id`s of both the page and the section, separated by commas.|`22afcd64-...-3fe37c0229f9,079f6f6b-...-3ec5941a7491`|`string`|
+|label|The label of an item|`Has top management taken accountability for the effectiveness of the QMS?`|`string`|
+|response|The label of a multiple-choice question's response.|`Yes`|`string`|
+|response_id|The unique identifier of a multiple-choice question's response.|`060ace00-1f61-468e-9c42-918fa93badcf`|`string`|
+|response_set_id|The unique identifier of a multiple-choice question's response set, including both [custom response sets](https://help.safetyculture.com/en_us/1255277532-H19tdtVw) and [Global Response Sets](https://help.safetyculture.com/en_us/1064273140-B1GTmOFNw).|`c6c011ed-4ade-460d-a04b-da730834b667`|`string`|
+|is_failed_response|The indicator for whether a question has received a failed response or not. iAuditor allows responses to be [marked as failed](https://help.safetyculture.com/en_us/1064142118-SkE5mOtNv) so that they can be flagged for analytics purposes and more.|`TRUE` or `FALSE`|`boolean`|
+|comment|The notes added to an item. iAuditor allows users to add notes to questions as comments.|`This is a note.`|`string`|
+|media_hypertext_reference|The API endpoint of an item's media attachment. You can make `GET` API requests to download media attachments.|`https://api.safetyculture.io/audits/audit_a5450a00...8c301490/media/3d7cef18-...434655b5`|`string`|
+|score|The score achieved for an inspection.|`90`|`float`|
+|max_score|The maximum achievable score for an inspection|`100`|`float`|
+|score_percentage|The score percentage achieved for an inspection. The percentage is represented in full, so 100% is shown as 100. Depending on the tool you use, you may want to divide this column by 100 to render the data as percentages.|`90`|`float`|
+|mandatory|The indicator for whether an item is mandatory or not. iAuditor allows questions to be [marked as mandatory](https://help.safetyculture.com/en_us/1064109300-Hkcb4uFEw) so that an inspection can only be completed once all mandatory questions have been answered.|`TRUE` or `FALSE`|`boolean`|
+|inactive|The indicator for whether an item is inactive or not. This could include questions that are nested under [Logic fields (smartfields)](https://help.safetyculture.com/1063912808-Hyoj7dFEP), where items nested under a Logic field that hasn't been triggered are considered inactive.|`TRUE` or `FALSE`|`boolean`|
+|location_latitude|The latitude coordinates of a location question response.|`-33.8858808`|`string`|
+|location_longitude|The longitude coordinates of a location question response.|`151.2116917`|`string`|

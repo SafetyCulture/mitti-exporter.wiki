@@ -1,4 +1,4 @@
-The data columns listed in each data set's table are in the same order they appear in the CSV and SQL outputs. All columns are of `String` type in SQL unless stated otherwise.
+The data columns listed in each data set's table are in the same order they appear in the CSV and SQL outputs.
 
 > Keep in mind that the data is designed to be pivoted so don't be put off if the files appear unusual or confusing in a spreadsheet reader.
 
