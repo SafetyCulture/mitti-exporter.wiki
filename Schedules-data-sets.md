@@ -11,7 +11,7 @@ The iAuditor Exporter can export the following schedule-related data sets:
 |-----|-----|-----|-----|
 |schedule_id|The unique identifier of a schedule.|`scheduleitem_0079fb74...0f57642d`|`string`|
 |description|The title of a schedule.|`Every 2 Weeks - Site Safety Reporting - General Population`|`string`|
-|reccurence|The recurrence settings of a schedule.|`INTERVAL=2;FREQ=WEEKLY;DTSTART=20210125T090000Z;BYDAY=MO`<br>for every 2 weeks on Monday starting from 25 Jan 2021 at 9 AM|`string`|
+|reccurence|The recurrence settings of a schedule.|`INTERVAL=2;FREQ=WEEKLY;DTSTART=20210125T090000Z`<br>`;BYDAY=MO`for every 2 weeks on Monday starting from<br>25 Jan 2021 at 9 AM|`string`|
 |duration|The recurrence duration of a schedule. In other words, how long each schedule repeat stays available.|`P1M10D20H` for one month, 10 days, and 20 hours|`string`|
 |modified_at|The date and time a schedule was last modified in Coordinated Universal Time (UTC).|`2021-03-03T12:58:23.011Z`|`datetime`|
 |exported_at|The date and time the schedules data set table was exported via the iAuditor Exporter in the local timezone.|`2021-03-04T13:06:29.599871+11:00`|`datetime`|
