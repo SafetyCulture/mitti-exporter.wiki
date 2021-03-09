@@ -27,5 +27,5 @@ The iAuditor Exporter can export the following template-related data sets:
 |permission_id|The unique identifiers a group or user and the template they have access to, as well as the [access level](https://help.safetyculture.com/en_us/1405190632-HJ450wKNv) they have over the template, separated by underscores (`_`).|`template_0000a080...3a026ee2_delete`<br>`_user_3a7dfb92...1ade8ced`|`string`|
 |template_id|The unique identifier of a template.|`template_71614857...02eb3130`|`string`|
 |permission|The permission or access level a group or user has over a template.|`view` or `edit` or `delete`|`string`|
-|assignee_id|The unique identifier of a group or user.|`role_00168391...f0898faa`|`string`|
+|assignee_id|The unique identifier of a group or user. You can refer to your [groups](https://github.com/SafetyCulture/iauditor-exporter/wiki/Organization-data-sets#groups) or [users](https://github.com/SafetyCulture/iauditor-exporter/wiki/Organization-data-sets#users) data set table to find out each assignee's name.|`role_00168391...f0898faa`|`string`|
 |assignee_type|The type of an assignee.|`user` or `role`|`string`|
