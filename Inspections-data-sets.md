@@ -9,7 +9,7 @@ The iAuditor Exporter can export the following inspection-related data sets:
 |Column|Description|Example|SQL data type|
 |-----|-----|-----|-----|
 |audit_id|The unique identifier of an inspection.|`audit_a5450a00...8c301490`|`string`|
-|name|The [name or title](https://help.safetyculture.com/en_us/1064470069-Sk8Bf_YVD) of an inspection|`3 Mar 2021 / Jack Han`|`string`|
+|name|The [name or title](https://help.safetyculture.com/en_us/1064470069-Sk8Bf_YVD) of an inspection.|`3 Mar 2021 / Jack Han`|`string`|
 |archived|The indicator for whether an inspection is archived or not.|`TRUE` or `FALSE`|`boolean`|
 |owner_name|The username of an inspection's owner.|`Jack Han`|`string`|
 |owner_id|The unique identifier of an inspection owner's account.|`user_4dc2e6b1...f0898faa`|`string`|
