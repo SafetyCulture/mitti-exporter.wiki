@@ -15,4 +15,3 @@
   * [Organization](https://github.com/SafetyCulture/iauditor-exporter/wiki/Organization-data-sets)
   * [Schedules](https://github.com/SafetyCulture/iauditor-exporter/wiki/Schedules-data-sets)
   * [Actions](https://github.com/SafetyCulture/iauditor-exporter/wiki/Actions-data-sets)
-* [Database model](https://github.com/SafetyCulture/iauditor-exporter/wiki/Database-model)

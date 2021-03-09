@@ -24,5 +24,3 @@ The data columns listed in each data set's table are in the same order they appe
 * **[Actions](https://github.com/SafetyCulture/iauditor-exporter/wiki/Actions-data-sets)**
   * [Actions](https://github.com/SafetyCulture/iauditor-exporter/wiki/Actions-data-sets#Actions)
   * [Action assignees](https://github.com/SafetyCulture/iauditor-exporter/wiki/Actions-data-sets#Action-assignees)
-
-***

@@ -16,6 +16,6 @@ Throughout the wiki, you will find instructions to run `a_command_line`. For the
 
 ## Ready to get started?
 
-You can navigate via the sidebar to first [download](https://github.com/SafetyCulture/iauditor-exporter/wiki/Download-the-iAuditor-Exporter) and [configure](https://github.com/SafetyCulture/iauditor-exporter/wiki/Configure-the-iAuditor-Exporter) the iAuditor Exporter, then [export your organization's data](Export-data). If you're interested, you can [learn more about the data output](https://github.com/SafetyCulture/iauditor-exporter/wiki/Understand-the-data) and [see how it's modeled](https://github.com/SafetyCulture/iauditor-exporter/wiki/Database-model).
+You can navigate via the sidebar to first [download](https://github.com/SafetyCulture/iauditor-exporter/wiki/Download-the-iAuditor-Exporter) and [configure](https://github.com/SafetyCulture/iauditor-exporter/wiki/Configure-the-iAuditor-Exporter) the iAuditor Exporter, then [export your organization's data](Export-data). If you're exporting your data to CSV or SQL, you can [learn more about each data set table's output](https://github.com/SafetyCulture/iauditor-exporter/wiki/Understand-the-data).
 
 Please follow the instructions in this wiki carefully. If you run into any errors or have any questions regarding the instructions, please [contact our customer support team](https://safetyculture.com/contact-us/) for assistance.
