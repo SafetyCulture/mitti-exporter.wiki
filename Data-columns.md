@@ -2,6 +2,10 @@ The data columns listed in each data set's table are in the same order they appe
 
 > Keep in mind that the data is designed to be pivoted so don't be put off if the files appear unusual or confusing in a spreadsheet reader.
 
+The following chart details the relationship between the available data sets:
+
+![data-relationships](https://raw.githubusercontent.com/SafetyCulture/iauditor-exporter/main/docs/assets/relationships.png)
+
 ***
 
 ## Data sets
