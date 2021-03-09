@@ -34,6 +34,8 @@ Each time you run an export, remember to navigate to the directory or folder whe
 
 If you encounter an error when running the iAuditor Exporter, you may be able to [refer to the error code and message](https://github.com/SafetyCulture/iauditor-exporter/wiki/Errors) to resolve the error yourself.
 
+> If you've made a mistake in the configuration file and want to reset your exports, you can delete the "export" folder in the iAuditor Exporter directory, then export again.
+
 ### Export to CSV and SQL
 
 * Run the following command line to export data to CSV:<br>`./iauditor-exporter csv`
