@@ -10,7 +10,7 @@ The `403 Forbidden` error indicates a problem with your token's permissions. Kee
 
 ### 504 Gateway Timeout
 
-The `504 Gateway Timeout` error indicates a problem with the amount of data that's been processed. You can lower the `export.limit` [configuration](https://github.com/SafetyCulture/iauditor-exporter/wiki/Configure-the-iAuditor-Exporter#configuration-options) to reduce the amount of data that gets processed per batch.
+The `504 Gateway Timeout` error indicates a problem with the amount of data that's been processed. You can lower the `export.inspection.limit` [configuration](https://github.com/SafetyCulture/iauditor-exporter/wiki/Configure-the-iAuditor-Exporter#configuration-options) to reduce the amount of data that gets processed per batch.
 
 ### All other errors
 
