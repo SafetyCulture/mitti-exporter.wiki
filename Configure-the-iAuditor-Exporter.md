@@ -44,6 +44,7 @@ export:
     archived: "false"
     completed: "true"
     included_inactive_items: false
+    limit: 100
     skip_ids: []
   media: false
   media_path: ./export/media/
@@ -74,14 +75,15 @@ The following table outlines each configuration field's purpose and accepted val
 |export.incremental|The flag to remember or not remember where the last export run for actions, action_assignees, inspections, inspection_items, and templates tables have gotten up to. We recommend keeping this set to `true`, so that the iAuditor Exporter only exports new or updated data.|`true` or `false`|`true`|
 |export.inspection.archived|The flag to export archived or active or both archived and active inspections.|`"true"` or `"false"` or `"both"`|`"false"`|
 |export.inspection.completed|The flag to export completed or incomplete or both completed and incomplete inspections.|`"true"` or `"false"` or `"both"`|`"true"`|
-|export.inspection.included_inactive_items|The flag to include or not include inactive question items in the inspection_items table for CSV and SQL. This is relevant to templates that use [Logic fields (smartfield)](https://help.safetyculture.com/en_us/1063912808-Hyoj7dFEP), where items nested under a Logic field that hasn't been triggered are considered inactive.<br><br>Please note that this setting can only be set before the database table is created. If you need to change this at a later date, drop the table first and allow it to be recreated.|`true` or `false`|`false`|
-|export.skip_ids|The inspection IDs to skip for inspection exports.|`["audit_a3a4dcfa...8bdd55e7","audit_117df5ec...6332c485"]`|`[]`|
+|export.inspection.included_<br>inactive_items|The flag to include or not include inactive question items in the inspection_items table for CSV and SQL. This is relevant to templates that use [Logic fields (smartfield)](https://help.safetyculture.com/en_us/1063912808-Hyoj7dFEP), where items nested under a Logic field that hasn't been triggered are considered inactive.<br><br>Please note that this setting can only be set before the database table is created. If you need to change this at a later date, drop the table first and allow it to be recreated.|`true` or `false`|`false`|
+|export.limit|The limit for the number of inspections that gets processed per batch. This only applies to CSV and SQL exports.|`50`|`100`|
+|export.skip_ids|The inspection IDs to skip for inspection exports.|`["audit_a3a4dcfa...8bdd55e7","audit_`<br>`117df5ec...6332c485"]`|`[]`|
 |export.media|The flag to export media with CSV and SQL exports or not.|`true` or `false`|`false`|
 |export.media_path|The absolute or relative path to save exported media files.|`C:\Documents\Inspection-media\`|`./export/media/`|
 |export.modified_after|The timestamp in Coordinated Universal Time (UTC) to start inspections and actions exports. This field accepts multiple date formats. If you want to export all time data from your organization, leave the default setting.|`2006-01-02T15:04:05.000Z`<br>`Mon, 02 Jan 2006 15:04:05 MST`<br>`02 Jan 06 15:04 MST`<br>`Monday, 02-Jan-06 15:04:05 MST`<br>`Mon Jan 2 15:04:05 2006`<br>`Mon Jan 2 15:04:05 MST 2006`<br>`2006-01-02`<br>`02 Jan 2006`|`""`|
 |export.path|The absolute or relative path to save exported data. This applies to all formats except for SQL.|`C:\Documents\iAuditor\`|`./export/`|
 |export.site.include_deleted|The flag to include or not include deleted sites in sites table exports.|`true` or `false`|`false`|
 |export.tables|The CSV and/or SQL tables to export. By default, the iAuditor Exporter exports [all data set tables](https://github.com/SafetyCulture/iauditor-exporter/wiki/Export-data), unless specified.|`[inspections,inspection_items]`|`[]`|
-|export.template_ids|The template IDs to filter by for inspections and schedules export.|`["template_0dda96ce...802197ea","template_89e72faa...bd30f88c"]`|`[]`|
+|export.template_ids|The template IDs to filter by for inspections and schedules export.|`["template_0dda96ce...802197ea","templ`<br>`ate_89e72faa...bd30f88c"]`|`[]`|
 |report.format|The format for inspection report exports.|`["PDF"]` or `["WORD"]` or `["PDF","WORD"]`|`[]`|
 |report.preference_id|The [Report Preference](https://help.safetyculture.com/en_us/1064174422-BkeAqPF4D) to apply for PDF and Word inspection reports. Please note that only Report Preferences for all templates can be used. Learn how to [retrieve preference IDs](https://developer.safetyculture.io/#search-report-preferences).|`"22af6c2b-e279-40b1-874f-0a4340930b6f"`|`""`|
