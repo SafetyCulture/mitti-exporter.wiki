@@ -12,7 +12,7 @@ Please note that you must be on our [Premium or Enterprise subscription](https:/
 
 As the iAuditor Exporter runs on a command-line interface (CLI), we recommend that you have some basic knowledge of running command lines before configuration.
 
-Throughout the wiki, you will find instructions to run `a_command_line`. For these instructions, type in the texts that are formatted `like so` in your command line window, and then press enter/return on your keyboard to run the command line.
+Throughout the wiki, you will find instructions to run `a_command_line`. For these instructions, type in the texts that are formatted `like so` in your command line window, and then press <kbd>enter</kbd> or <kbd>return</kbd> on your keyboard to run the command line.
 
 ## Ready to get started?
 
