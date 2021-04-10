@@ -5,6 +5,7 @@
 * [Configuration](https://github.com/SafetyCulture/iauditor-exporter/wiki/Configure-the-iAuditor-Exporter)
 * [Database support](https://github.com/SafetyCulture/iauditor-exporter/wiki/Database-support)
 * [Export data](https://github.com/SafetyCulture/iauditor-exporter/wiki/Export-data)
+* [Scheduling Exports](https://github.com/SafetyCulture/iauditor-exporter/wiki/How-to-Schedule-Exports)
 * [Errors](https://github.com/SafetyCulture/iauditor-exporter/wiki/Errors)
 
 ### [Understand the data](https://github.com/SafetyCulture/iauditor-exporter/wiki/Understand-the-data)
