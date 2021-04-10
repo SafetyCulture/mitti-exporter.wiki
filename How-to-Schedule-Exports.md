@@ -12,3 +12,6 @@ On Windows, the easiest way to schedule your exports is to use the built-in Wind
 9. In "Start In" you need to paste in the full path to the folder containing iauditor-exporter.exe. Easiest thing to do is just copy it from the path 
 10. Click next and review your settings. Press Finish
 11. Test it out by clicking "Run" down the bottom right
+
+# Mac OS/Linux
+We recommend using cron to schedule on these systems. 
