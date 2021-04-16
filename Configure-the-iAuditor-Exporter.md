@@ -85,6 +85,6 @@ The following table outlines each configuration field's purpose and accepted val
 |export.site.include_deleted|The flag to include or not include deleted sites in sites table exports.|`true` or `false`|`false`|
 |export.tables|The CSV and/or SQL tables to export. By default, the iAuditor Exporter exports [all data set tables](https://github.com/SafetyCulture/iauditor-exporter/wiki/Export-data), unless specified.|`[inspections,inspection_items]`|`[]`|
 |export.template_ids|The template IDs to filter by for inspections and schedules export.|`["template_0dda96ce...802197ea","templ`<br>`ate_89e72faa...bd30f88c"]`|`[]`|
-|report.filename_convention|The format for the file name of inspection report exports.|`INSPECTION_TITLE` or `INSPECTION_ID`|`[]`|
-|report.format|The format for inspection report exports.|`["PDF"]` or `["WORD"]` or `["PDF","WORD"]`|`[]`|
+|report.filename_convention|The naming convention for inspection report exports. Either by the [inspection title](https://help.safetyculture.com/en_us/1286768606-Sk1GuF4D) or the inspection ID.|`INSPECTION_TITLE` or `INSPECTION_ID`|`INSPECTION_TITLE`|
+|report.format|The format for inspection report exports.|`["PDF"]` or `["WORD"]` or `["PDF","WORD"]`|`["PDF"]`|
 |report.preference_id|The [Report Preference](https://help.safetyculture.com/en_us/1064174422-BkeAqPF4D) to apply for PDF and Word inspection reports. Please note that only Report Preferences for all templates can be used. Learn how to [retrieve preference IDs](https://developer.safetyculture.io/#search-report-preferences).|`"22af6c2b-e279-40b1-874f-0a4340930b6f"`|`""`|
