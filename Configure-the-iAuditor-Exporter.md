@@ -1,14 +1,19 @@
 1. Open your command-line application. This can be “PowerShell” for Windows and “Terminal” for macOS.
 2. In your command line window, navigate to the location where you stored the iAuditor Exporter. Learn how to change directory or folder using command lines on [Windows](https://docs.microsoft.com/windows-server/administration/windows-commands/cd) and [macOS](https://github.com/0nn0/terminal-mac-cheatsheet#core-commands).
 3. Run the following command line:
-  `./iauditor-exporter configure` (If you are using the Windows Command Prompt rather than Powershell this command may give an error. Run `.\iauditor-exporter configure` or `iauditor-exporter configure` if you get an error around "." not being recognised.)
-
+  `./iauditor-exporter configure`
     <details>
       <summary>macOS users</summary>
 
     If you’re running macOS, you may come across the following error message: “iauditor-exporter” cannot be opened because the developer cannot be verified. You can go to your Mac’s System Preferences > Security & Privacy > General settings to **Allow Anyway**, then retry the command line and click **Open** in the pop-up window.
 
     ![allow-iauditor-exporter](https://cdn.kustomerhostedcontent.com/media/5f43d9f2d8e9a40019dc913b/50d98610748bf23c5822cfb7b8b303f9.png)
+
+    </details>
+    <details>
+      <summary>Windows Command Prompt Users</summary>
+
+    If you are using the Windows Command Prompt rather than Powershell this command may give an error. Run `.\iauditor-exporter configure` or `iauditor-exporter configure` if you get an error around "." not being recognised.
 
     </details>
 
