@@ -1,7 +1,8 @@
 1. Open your command-line application. This can be “PowerShell” for Windows and “Terminal” for macOS.
 2. In your command line window, navigate to the location where you stored the iAuditor Exporter. Learn how to change directory or folder using command lines on [Windows](https://docs.microsoft.com/windows-server/administration/windows-commands/cd) and [macOS](https://github.com/0nn0/terminal-mac-cheatsheet#core-commands).
 3. Run the following command line:
-  `./iauditor-exporter configure`
+  `./iauditor-exporter configure` (If you are using the Windows Command Prompt rather than Powershell this command may give an error. Run `.\iauditor-exporter configure` or `iauditor-exporter configure` if you get an error around "." not being recognised.)
+
     <details>
       <summary>macOS users</summary>
 
