@@ -17,7 +17,7 @@
 
     </details>
 
-4. If you are using Windows Powershell, run the following command line: `notepad.exe iauditor-exporter.yaml` - for all other systems, run `open iauditor-exporter.yaml`. If you have any trouble opening the configuration file, return to the folder where you stored the exporter and simply double click `iauditor-exporter.yaml` to open it in your preferred text editor. 
+4. If you are using Windows Powershell, run the following command line: `start iauditor-exporter.yaml` - for all other systems, run `open iauditor-exporter.yaml`. If you have any trouble opening the configuration file, return to the folder where you stored the exporter and simply double click `iauditor-exporter.yaml` to open it in your preferred text editor. 
   This opens the configuration file for the iAuditor Exporter.
 5. For a basic configuration, update the following fields:
    * **access_token**: Input your [iAuditor API token](https://help.safetyculture.com/en_us/1063650457-rkCBKDK4P).
