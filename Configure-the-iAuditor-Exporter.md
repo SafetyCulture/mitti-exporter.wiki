@@ -11,14 +11,27 @@
 
     </details>
     <details>
-      <summary>Windows Command Prompt Users</summary>
+      <summary>Windows Command Prompt users</summary>
 
-    If you are using the Windows Command Prompt rather than Powershell this command may give an error. Run `.\iauditor-exporter configure` or `iauditor-exporter configure` if you get an error around "." not being recognised.
+    If you're using Windows Command Prompt rather than PowerShell, the command above may return an error. If you get an error around "." not being recognized, run `.\iauditor-exporter configure` or `iauditor-exporter configure`.
 
     </details>
 
-4. If you are using Windows Powershell, run the following command line: `notepad.exe iauditor-exporter.yaml` - for all other systems, run `open iauditor-exporter.yaml`. If you have any trouble opening the configuration file, return to the folder where you stored the exporter and simply double click `iauditor-exporter.yaml` to open it in your preferred text editor. 
-  This opens the configuration file for the iAuditor Exporter.
+4. Proceed accordingly to open the configuration file:
+    <details>
+      <summary>Windows PowerShell</summary>
+    
+      Run the following command line: `notepad.exe iauditor-exporter.yaml`
+
+    </details>
+    <details>
+      <summary>All other command-line applications</summary>
+
+      Run the following command line: `open iauditor-exporter.yaml`
+
+    </details>
+   If you have any trouble opening the configuration file, return to the folder where you stored the iAuditor Exporter and double-click "iauditor-exporter.yaml" to open it.
+
 5. For a basic configuration, update the following fields:
    * **access_token**: Input your [iAuditor API token](https://help.safetyculture.com/en_us/1063650457-rkCBKDK4P).
    * **modified_after**: Specify the date and time to start inspection exports from, based on the date inspections are modified, in Coordinated Universal Time (UTC). This field supports [multiple date and time formats](#exportmodified_after).
