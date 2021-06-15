@@ -39,7 +39,7 @@ If you encounter an error when running the iAuditor Exporter, you may be able to
 ### Export to CSV and SQL
 
 * Run the following command line to export data to CSV:<br>`./iauditor-exporter csv`
-* Run the following command line to export data to CSV:<br>`./iauditor-exporter sql`
+* Run the following command line to export data to SQL:<br>`./iauditor-exporter sql`
 
 If you want to export inspection media as well, [update the flag for `export.media` to `true` in the configuration file](https://github.com/SafetyCulture/iauditor-exporter/wiki/Configure-the-iAuditor-Exporter#configuration-options). Alternatively, you can export with media by supplying the media flag in the command line. For example:
 * **CSV**: `./iauditor-exporter csv --export-media`
