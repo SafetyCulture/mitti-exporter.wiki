@@ -19,8 +19,8 @@ The iAuditor Exporter can export the following data sets from your organization:
 |Schedules|Lists the schedules you have access to.|`schedules`|
 |Schedule assignees|Lists the assignees for each schedule you have access to.|`schedule_assignees`|
 |Schedule occurences|Lists the completion history for schedules you have access to.|`schedule_occurences`|
-|Actions|Lists the actions in your organization.|`actions`|
-|Action assignees|Lists the assignees for each action.|`action_assignees`|
+|Actions (requires the ["Data Access" permission](https://help.safetyculture.com/en_us/1064470038-SynTJdtEw))|Lists the actions in your organization.|`actions`|
+|Action assignees (requires the ["Data Access" permission](https://help.safetyculture.com/en_us/1064470038-SynTJdtEw))|Lists the assignees for each action.|`action_assignees`|
 
 The format keys can be used to specify the data set tables to export. If you want to see the schema for each data set for CSV and SQL exports, run the following command line:<br>`/.iauditor-exporter schema`
 
