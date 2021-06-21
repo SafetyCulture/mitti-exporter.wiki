@@ -1,5 +1,7 @@
 We periodically publish new versions of the iAuditor Exporter to fix bugs or add new features.
 
+> You can [watch our releases](https://docs.github.com/en/github/managing-subscriptions-and-notifications-on-github/setting-up-notifications/configuring-notifications#configuring-your-watch-settings-for-an-individual-repository) to get notified when new versions are published.
+
 This page shows you how to update your existing iAuditor Exporter on your computer or server to the latest version.
 
 1.  [Download the latest release of the iAuditor Exporter](https://github.com/SafetyCulture/iauditor-exporter/releases) for your platform (Windows, macOS, or Linux).
