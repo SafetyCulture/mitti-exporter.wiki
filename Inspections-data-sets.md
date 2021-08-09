@@ -37,7 +37,7 @@ The iAuditor Exporter can export the following inspection-related data sets:
 |client_site|This is an old field from an older version of the iAuditor template editor. This column only populates if you've exported inspection data that was created prior to late-2019.|N/A|`string`|
 |latitude|The latitude coordinates of an inspection's location.|`-33.8858808`|`string`|
 |longitude|The longitude coordinates of an inspection's location.|`151.2116917`|`string`|
-|web_report_link|The web app URL of an inspection report. Please note that links in this column are not [public web report links](https://help.safetyculture.com/en_us/1063814672-BkzsulyUv).|`https://app.safetyculture.io/report`<br>`/audit/audit_a5450a00...8c301490`|`string`|
+|web_report_link|The URL of an inspection report. Depending on your configuration, the links are either private (requires log in to iAuditor) or [public](https://help.safetyculture.com/en_us/1063814672-BkzsulyUv).|`https://app.safetyculture.io/report`<br>`/audit/audit_a5450a00...8c301490`<br>or<br>`https://app.safetyculture.io/report`<br>`/public/audit/8b5965a4...e820fe78`|`string`|
 
 ## Inspection items
 
