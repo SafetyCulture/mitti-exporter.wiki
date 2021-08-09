@@ -53,6 +53,8 @@ api:
   tls_cert: ""
   tls_skip_verify: false
   url: https://api.safetyculture.io
+csv:
+  max_rows_per_file: 1000000
 db:
   connection_string: ""
   dialect: mysql
@@ -64,6 +66,7 @@ export:
     included_inactive_items: false
     limit: 100
     skip_ids: []
+    web_report_link: private
   media: false
   media_path: ./export/media/
   modified_after: ""
@@ -73,7 +76,9 @@ export:
   tables: []
   template_ids: []
 report:
-  format: []
+  filename_convention: INSPECTION_TITLE
+  format:
+  - PDF
   preference_id: ""
 ```
 
@@ -96,6 +101,7 @@ The following table outlines each configuration field's purpose and accepted val
 |export.inspection.included_<br>inactive_items|The flag to include or not include inactive question items in the inspection_items table for CSV and SQL. This is relevant to templates that use [Logic fields (smartfield)](https://help.safetyculture.com/en_us/1063912808-Hyoj7dFEP), where items nested under a Logic field that hasn't been triggered are considered inactive.<br><br>Please note that this setting can only be set before the database table is created. If you need to change this at a later date, drop the table first and allow it to be recreated.|`true` or `false`|`false`|
 |export.inspection.limit|The limit for the number of inspections that gets processed per batch. This only applies to CSV and SQL exports.|`50`|`100`|
 |export.inspection.skip_ids|The inspection IDs to skip for inspection exports.|`["audit_a3a4dcfa...8bdd55e7","audit_`<br>`117df5ec...6332c485"]`|`[]`|
+|export.inspection.web_report_link|The flag to export private (requires log in to iAuditor) or [public](https://help.safetyculture.com/en_us/000687-BkzsulyUv) inspection report links.|`private` or `public`|`private`|
 |export.media|The flag to export media with CSV and SQL exports or not.|`true` or `false`|`false`|
 |export.media_path|The absolute or relative path to save exported media files.|`C:\Documents\Inspection-media\`|`./export/media/`|
 |export.modified_after|The timestamp in Coordinated Universal Time (UTC) to start inspections and actions exports. This field accepts multiple date formats. If you want to export all time data from your organization, leave the default setting.|`2006-01-02T15:04:05.000Z`<br>`Mon, 02 Jan 2006 15:04:05 MST`<br>`02 Jan 06 15:04 MST`<br>`Monday, 02-Jan-06 15:04:05 MST`<br>`Mon Jan 2 15:04:05 2006`<br>`Mon Jan 2 15:04:05 MST 2006`<br>`2006-01-02`<br>`02 Jan 2006`|`""`|
