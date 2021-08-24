@@ -93,7 +93,7 @@ The following table outlines each configuration field's purpose and accepted val
 |api.tls_cert|The custom root CA certificate to use for API requests.|`"/path/to/my/root-ca.pem"`|`""`|
 |api.tls_skip_verify|The flag to skip or not skip API TLS certificate verifications.|`true` or `false`|`false`|
 |api.url|The iAuditor API URL. The default value should be used at all times.|`https://api.safetyculture.io`|`https://api.safetyculture.io`|
-|db.connection_string|The database connection string.|`user:pass@tcp(127.0.0.1:3306)/dbname?charset=utf8mb4&parseTime=True&loc=Local`|`""`|
+|db.connection_string|The database connection string.|SQL: `sqlserver://user:pass@localhost:1433?database=dbname` <br /> MySQL: `user:pass@tcp(127.0.0.1:3306)/dbname?charset=utf8mb4&parseTime=True&loc=Local` <br /> Postgres: `postgresql://user:pass@localhost:5434/dbname`|`""`|
 |db.dialect|The database dialect.|`mysql` or `postgres` or `sqlserver`|`mysql`|
 |export.incremental|The flag to remember or not remember where the last export run for actions, action_assignees, inspections, inspection_items, and templates tables have gotten up to. We recommend keeping this set to `true`, so that the iAuditor Exporter only exports new or updated data.|`true` or `false`|`true`|
 |export.inspection.archived|The flag to export archived or active or both archived and active inspections.|`"true"` or `"false"` or `"both"`|`"false"`|
