@@ -27,7 +27,7 @@ The iAuditor Exporter can export the following organization-related data sets:
 |firstname|The first name of a user.|`Jack`|`string`|
 |lastname|The last name of a user.|`Han`|`string`|
 |active|The indicator for whether a user is active or not.|`TRUE` or `FALSE`|`boolean`|
-|last_seen_at|The date and time the user was last seen. **NOTE this will only display if the user has accessed iAuditor after the 12th of October 2021**.|`2021-03-04T13:06:29.599871+11:00`|`datetime`|
+|last_seen_at|The date and time the user was last seen (within 20 minutes). **NOTE this will only display if the user has accessed iAuditor after the 12th of October 2021**.|`2021-03-04T13:06:29.599871+11:00`|`datetime`|
 |exported_at|The date and time the users data set table was exported via the iAuditor Exporter in the local timezone.|`2021-03-04T13:06:29.599871+11:00`|`datetime`|
 
 ### Groups
