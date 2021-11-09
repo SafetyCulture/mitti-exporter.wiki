@@ -1,8 +1,8 @@
 Although Area and Region aren't available directly from our connectors at the moment, we do have a dedicated Sites API that we can query directly from within Power BI. To add a table of Areas and Regions, do the following:
 
-* Open Query Editor (Click `Transform Data")
+* Open Query Editor (Click `Transform Data`)
 * Click `Manage Parameters` then `New Parameter`
-* Name the Parameter `API Token` (the capitalisation matters, ensure it's named exactly like this) and in `Current Value` enter your iAuditor API token. If you don't have the one you originally used, you can safely generate another from your account. 
+* Name the Parameter `API Token` (the capitalization matters, ensure it's named exactly like this) and in `Current Value` enter your iAuditor API token. If you don't have the one you originally used, you can safely generate another from your account. 
 * Click `New Source` then `Blank Query`
 * Click `Advanced Editor`
 * Copy the below code and paste it into the editor - be sure to replace any existing code in the box. 
