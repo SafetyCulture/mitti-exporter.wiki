@@ -19,3 +19,7 @@
     *   [Organization](https://github.com/SafetyCulture/iauditor-exporter/wiki/Organization-data-sets)
     *   [Schedules](https://github.com/SafetyCulture/iauditor-exporter/wiki/Schedules-data-sets)
     *   [Actions](https://github.com/SafetyCulture/iauditor-exporter/wiki/Actions-data-sets)
+
+### Power BI Guides
+
+* [Adding Area and Region to the Sites Table](https://github.com/SafetyCulture/iauditor-exporter/wiki/Adding-Area-and-Region-to-the-Sites-table-in-Power-BI)
