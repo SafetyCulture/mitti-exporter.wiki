@@ -31,7 +31,7 @@ in
 ```
 
 * Click `Done` and the table should populate with your areas and regions.
-* You can take this opportunity to rename the table something more useful, the field to change is in the top right corner of your screen. 
+* Take this opportunity to rename the table to `area_region`. The field to change is in the top right corner of your screen. 
 
 * Click `Close & Apply` and allow the report to refresh
 * Open the relationship view (third icon down on the far left)
@@ -53,4 +53,4 @@ in
 `Region = [m. Region]`
 
 
-You should now have a fully populated Site, Area and Region table. 
+You should now have a fully populated Site, Area, and Region table. 
