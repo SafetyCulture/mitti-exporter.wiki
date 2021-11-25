@@ -3,7 +3,7 @@ The iAuditor Exporter can export the following organization-related data sets:
 * [Users](#Users): Lists the users in your organization.
 * [Groups](#Groups): Lists the groups in your organization.
 * [Group users](#Group-users): Lists the users for each group.
-* [History](#History): Lists the organisation history of activity log events.
+* [Activity log events](#Activity-log-events): Lists the organisation history of activity log events.
 
 ***
 
@@ -47,7 +47,7 @@ The iAuditor Exporter can export the following organization-related data sets:
 |group_id|The unique identifier of a group. Filter by a group to see which users it includes. You can refer to your [groups data set table](https://github.com/SafetyCulture/iauditor-exporter/wiki/Organization-data-sets#groups) to find out each group's name.|`role_00168391...f0898faa`|`string`|
 |exported_at|The date and time the group users data set table was exported via the iAuditor Exporter in the local timezone.|`2021-03-04T13:06:29.599871+11:00`|`datetime`|
 
-### History
+### Activity log events
 
 |Column|Description|Example|SQL data type|
 |-----|-----|-----|-----|
