@@ -45,6 +45,7 @@ The iAuditor Exporter can export the following organization-related data sets:
 |-----|-----|-----|-----|
 |user_id|The unique identifier of a user. Filter by a user to see which groups they're part of. You can refer to your [users data set table](https://github.com/SafetyCulture/iauditor-exporter/wiki/Organization-data-sets#users) to find out each user's name.|`user_4dc2e6b1...f0898faa`|`string`|
 |group_id|The unique identifier of a group. Filter by a group to see which users it includes. You can refer to your [groups data set table](https://github.com/SafetyCulture/iauditor-exporter/wiki/Organization-data-sets#groups) to find out each group's name.|`role_00168391...f0898faa`|`string`|
+|organisation_id|The unique identifier of the iAuditor organization.|`role_e07b6ac0...182f65d9`|`string`|
 |exported_at|The date and time the group users data set table was exported via the iAuditor Exporter in the local timezone.|`2021-03-04T13:06:29.599871+11:00`|`datetime`|
 
 ### Activity log events
