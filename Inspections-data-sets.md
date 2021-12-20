@@ -64,7 +64,7 @@ The iAuditor Exporter can export the following inspection-related data sets:
 |response_set_id|The unique identifier of a multiple-choice question's response set, including both [custom response sets](https://help.safetyculture.com/en_us/1255277532-H19tdtVw) and [Global Response Sets](https://help.safetyculture.com/en_us/1064273140-B1GTmOFNw).|`c6c011ed-4ade-460d-a04b-da730834b667`|`string`|
 |is_failed_response|The indicator for whether a question has received a failed response or not. iAuditor allows responses to be [marked as failed](https://help.safetyculture.com/en_us/1064142118-SkE5mOtNv) so that they can be flagged for analytics purposes and more.|`TRUE` or `FALSE`|`boolean`|
 |comment|The notes added to an item. iAuditor allows users to add notes to questions as comments.|`This is a note.`|`string`|
-|media_files|List of files attached |`209f5a51...d0033a4bdd37.png`|`string`|
+|media_files|The list of media attachments. |`209f5a51...d0033a4bdd37.png`|`string`|
 |media_ids|The unique identifier of a media attachment.|`3a530ebf-...-bd1ac8103291`|`string`|
 |media_hypertext_reference|The API endpoints of an item's media attachments. Each cell is a comma separated list of all media attachments connected to an item. You can make `GET` API requests to download media attachments.|`https://api.safetyculture.io/audits/audit`<br>`_a5450a00...8c301490/media/3d7cef18-...43`<br>`4655b5`|`string`|
 |score|The score achieved for an inspection.|`90`|`float`|
