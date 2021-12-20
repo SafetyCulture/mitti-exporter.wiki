@@ -25,6 +25,7 @@ The iAuditor Exporter can export the following action-related data sets:
 |audit_title|The [name or title](https://help.safetyculture.com/en_us/1064470069-Sk8Bf_YVD) of an action's relevant inspection.|`3 Mar 2021 / Jack Han`|`string`|
 |audit_item_id|The unique identifier of an action's relevant question item.|`079f6f6b-...-3ec5941a7491`|`string`|
 |audit_item_label|The label of an action's relevant question item.|`Does the Hand Sanitizer contain at least 60% alcohol content?`|`string`|
+|organisation_id|The unique identifier of the iAuditor organization.|`role_e07b6ac0...182f65d9`|`string`|
 
 
 ### Action assignees
