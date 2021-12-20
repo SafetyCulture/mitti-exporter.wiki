@@ -19,7 +19,8 @@ The iAuditor Exporter can export the following inspection-related data sets:
 |max_score|The maximum achievable score for an inspection|`100`|`float`|
 |score_percentage|The score percentage achieved for an inspection. The percentage is represented in full, so 100% is shown as `100`. Depending on the tool you use, you may want to divide this column by 100 to render the data as percentages.|`90`|`float`|
 |duration|The time taken to conduct an inspection, represented in seconds. Please note that [inspection duration is only recorded on the iAuditor mobile app](https://help.safetyculture.com/1478688895-SJDXSvtVw).|`240`|`string`|
-|template_id|The unique identifier of an inspection's template.|`template_71614857...02eb3130`|`string`|
+|template_id|The unique identifier of an inspection's template.|`role_71614857...02eb3130`|`string`|
+|organisation_id|The unique identifier of an organisation.|`template_71614857...02eb3130`|`string`|
 |template_name|The name or title of an inspection's template.|`Health & Safety Inspection Report`|`string`|
 |template_author|The username of an inspection's template author.|`Jack Han`|`string`|
 |site_id|The unique identifier of an [inspection's site](https://support.safetyculture.com/team-management/add-sites-to-your-organization/). You can refer to your [sites data set table](https://github.com/SafetyCulture/iauditor-exporter/wiki/Organization-data-sets#sites) to find out each site's label.|`location_359a89f9...1ae20ff2`|`string`|
@@ -55,6 +56,7 @@ The iAuditor Exporter can export the following inspection-related data sets:
 |type|The item type of an item. Please note that in some cases, the `type` value of an item may change if the item is modified. For example:<br><br>A `question` becomes `list` if the associated response set has more than five responses and/or has at least one response that contains 30 or more characters.|`question`<br>`list`<br>`media`<br>`signature`<br>`slider`<br>`text`<br>`textsingle`<br>`address`<br>`checkbox`<br>`datetime`<br>`drawing`<br>`category`<br>`section`<br>`smartfield`<br>`information`<br>`dynamicfield`<br>`element`<br>`primeelement`|`string`|
 |category|The label of an item's parent section or page.|`Title Page`|`string`|
 |category_id|The unique identifier of an item's immediate parent section or page. For example, if an item is not part of a section, then its `category_id` is the page's `item_id`.|`079f6f6b-...-3ec5941a7491`|`string`|
+|organisation_id|The unique identifier of an organisation.|`template_71614857...02eb3130`|`string`|
 |parent_ids|The unique identifiers of an item's parent items. Each cell is a comma separated list of all the `item_id`s a given item is nested under. For example, an item can be part of a section that's on an inspection page, meaning its `parent_ids` are the `item_id`s of both the page and the section, separated by commas.|`22afcd64-...-3fe37c0229f9,07`<br>`9f6f6b-...-3ec5941a7491`|`string`|
 |label|The label of an item|`Has top management taken accountability`<br>`for the effectiveness of the QMS?`|`string`|
 |response|The label of a multiple-choice question's response. Please note that this populates only when an item has a response.|`Yes`|`string`|
@@ -62,6 +64,8 @@ The iAuditor Exporter can export the following inspection-related data sets:
 |response_set_id|The unique identifier of a multiple-choice question's response set, including both [custom response sets](https://help.safetyculture.com/en_us/1255277532-H19tdtVw) and [Global Response Sets](https://help.safetyculture.com/en_us/1064273140-B1GTmOFNw).|`c6c011ed-4ade-460d-a04b-da730834b667`|`string`|
 |is_failed_response|The indicator for whether a question has received a failed response or not. iAuditor allows responses to be [marked as failed](https://help.safetyculture.com/en_us/1064142118-SkE5mOtNv) so that they can be flagged for analytics purposes and more.|`TRUE` or `FALSE`|`boolean`|
 |comment|The notes added to an item. iAuditor allows users to add notes to questions as comments.|`This is a note.`|`string`|
+|media_files|List of files attached |`209f5a51...d0033a4bdd37.png`|`string`|
+|media_ids|The unique identifier of a media attachment.|`3a530ebf-...-bd1ac8103291`|`string`|
 |media_hypertext_reference|The API endpoints of an item's media attachments. Each cell is a comma separated list of all media attachments connected to an item. You can make `GET` API requests to download media attachments.|`https://api.safetyculture.io/audits/audit`<br>`_a5450a00...8c301490/media/3d7cef18-...43`<br>`4655b5`|`string`|
 |score|The score achieved for an inspection.|`90`|`float`|
 |max_score|The maximum achievable score for an inspection|`100`|`float`|
