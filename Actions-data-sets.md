@@ -26,6 +26,7 @@ The iAuditor Exporter can export the following action-related data sets:
 |audit_item_id|The unique identifier of an action's relevant question item.|`079f6f6b-...-3ec5941a7491`|`string`|
 |audit_item_label|The label of an action's relevant question item.|`Does the Hand Sanitizer contain at least 60% alcohol content?`|`string`|
 |organisation_id|The unique identifier of the iAuditor organization.|`role_e07b6ac0...182f65d9`|`string`|
+|completed_at|The date and time an action was completed in Coordinated Universal Time (UTC). |`2021-02-02T04:31:48.287Z`|`datetime`|
 
 
 ### Action assignees
@@ -37,5 +38,6 @@ The iAuditor Exporter can export the following action-related data sets:
 |assignee_id|The unique identifier or email of an action's assignee.|`user_f9a117f8...6a733b3a`|`string`|
 |type|The type of an action's assignee.|`user` or `email`|`string`|
 |name|The name or email of an action's assignee.|`John Smith`|`string`|
+|organisation_id|The unique identifier of the iAuditor organization.|`role_e07b6ac0...182f65d9`|`string`|
 |modified_at|The date and time an action was last modified in Coordinated Universal Time (UTC).|`2021-03-03T12:58:23.011Z`|`datetime`|
 |exported_at|The date and time the action assignees data set table was exported via the iAuditor Exporter in the local timezone.|`2021-03-04T13:06:29.599871+11:00`|`datetime`|
