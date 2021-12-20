@@ -37,6 +37,7 @@ The iAuditor Exporter can export the following organization-related data sets:
 |-----|-----|-----|-----|
 |group_id|The unique identifier of a group.|`role_00168391...f0898faa`|`string`|
 |name|The name of a group.|`Product Team`|`string`|
+|organisation_id|The unique identifier of the iAuditor organization.|`role_e07b6ac0...182f65d9`|`string`|
 |exported_at|The date and time the groups data set table was exported via the iAuditor Exporter in the local timezone.|`2021-03-04T13:06:29.599871+11:00`|`datetime`|
 
 ### Group users
