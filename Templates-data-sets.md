@@ -12,7 +12,7 @@ The iAuditor Exporter can export the following template-related data sets:
 |archived|The indicator for whether a template is archived or not.|`TRUE` or `FALSE`|`boolean`|
 |name|The name or title of a template.|`Health & Safety Inspection Report`|`string`|
 |description|The description of a template.|`Use this weekly site safety inspection checklist to perform`<br>`an extensive inspection of a job site.Includes checks for`<br>`first aid facilities, fire prevention, emergencies, site security, PPE, etc.`|`string`|
-|organisation_id|The unique identifier of an organisation.|`template_71614857...02eb3130`|`string`|
+|organisation_id|The unique identifier of the iAuditor organization.|`role_e07b6ac0...182f65d9`|`string`|
 |owner_name|The username of a template's owner.|`Jack Han`|`string`|
 |owner_id|The unique identifier of a template's owner.|`user_4dc2e6b1...f0898faa`|`string`|
 |author_name|The username of a template' author.|`John Smith`|`string`|
@@ -30,4 +30,4 @@ The iAuditor Exporter can export the following template-related data sets:
 |permission|The permission or access level a group or user has over a template.|`view` or `edit` or `delete`|`string`|
 |assignee_id|The unique identifier of a group or user. You can refer to your [groups](https://github.com/SafetyCulture/iauditor-exporter/wiki/Organization-data-sets#groups) or [users](https://github.com/SafetyCulture/iauditor-exporter/wiki/Organization-data-sets#users) data set table to find out each assignee's name.|`role_00168391...f0898faa`|`string`|
 |assignee_type|The type of an assignee.|`user` or `role`|`string`|
-|organisation_id|The unique identifier of an organisation.|`template_71614857...02eb3130`|`string`|
+|organisation_id|The unique identifier of the iAuditor organization.|`role_e07b6ac0...182f65d9`|`string`|
