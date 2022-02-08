@@ -6,9 +6,7 @@ This wiki takes you how to configure and run the iAuditor Exporter to bulk expor
 
 ## Before you begin
 
-> The [**Python version of the iAuditor Exporter**](https://github.com/SafetyCulture/iauditor-exporter/tree/v2) is no longer being maintained. We recommend downloading this latest version for faster exporting and additional data sets.
-
-Please note that you must be on our [Premium or Enterprise subscription](https://safetyculture.com/pricing/) to configure and run the iAuditor Exporter.
+Please note that you must be on the [iAuditor Premium Plan](https://safetyculture.com/pricing/) to configure and run the iAuditor Exporter.
 
 As the iAuditor Exporter runs on a command-line interface (CLI), we recommend that you have some basic knowledge of running command lines before configuration.
 
