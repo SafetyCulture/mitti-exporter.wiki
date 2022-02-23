@@ -4,23 +4,24 @@ The iAuditor Exporter can export the following data sets from your organization:
 
 > All data sets apart from `inspection report` and `inspection JSON` can be exported to CSV and SQL.
 
-|Data set|Description|Format value|
-|-----|-----|-----|
-|Inspection report|Exports the inspection reports you have access to.|`PDF` and/or `WORD`|
-|Inspection JSON|Exports the inspections you have access to in JSON format.|N/A|
-|Inspections|Lists the inspections you have access to.|`inspections`|
-|Inspection items|Exports the inspection data you have access to.|`inspection_items`|
-|Templates|Lists templates you have access to.|`templates`|
-|Template permissions|Lists the access level users and/or groups have over each template you have access to.|`template_permissions`|
-|Sites|Lists the sites in your organization.|`sites`|
-|Users (requires the ["User Management" permission](https://help.safetyculture.com/en_us/1064273113-Hyv7g_tVv))|Lists the users in your organization.|`users`|
-|Groups (requires the ["Group Management" permission](https://help.safetyculture.com/en_us/1064273113-Hyv7g_tVv))|Lists the groups in your organization.|`groups`|
-|Group users (requires the ["Group Management" permission](https://help.safetyculture.com/en_us/1064273113-Hyv7g_tVv))|Lists the users for each group.|`group_users`|
-|Schedules|Lists the schedules you have access to.|`schedules`|
-|Schedule assignees|Lists the assignees for each schedule you have access to.|`schedule_assignees`|
-|Schedule occurences|Lists the completion history for schedules you have access to.|`schedule_occurences`|
-|Actions (requires the ["Data Access" permission](https://help.safetyculture.com/en_us/1064470038-SynTJdtEw))|Lists the actions in your organization.|`actions`|
-|Action assignees (requires the ["Data Access" permission](https://help.safetyculture.com/en_us/1064470038-SynTJdtEw))|Lists the assignees for each action.|`action_assignees`|
+| Data set                                                                                                              | Description                                                                            | Format value           |
+|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------|
+| Inspection report                                                                                                     | Exports the inspection reports you have access to.                                     | `PDF` and/or `WORD`    |
+| Inspection JSON                                                                                                       | Exports the inspections you have access to in JSON format.                             | N/A                    |
+| Inspections                                                                                                           | Lists the inspections you have access to.                                              | `inspections`          |
+| Inspection items                                                                                                      | Exports the inspection data you have access to.                                        | `inspection_items`     |
+| Templates                                                                                                             | Lists templates you have access to.                                                    | `templates`            |
+| Template permissions                                                                                                  | Lists the access level users and/or groups have over each template you have access to. | `template_permissions` |
+| Sites                                                                                                                 | Lists the sites in your organization.                                                  | `sites`                |
+| Users (requires the ["User Management" permission](https://help.safetyculture.com/en_us/1064273113-Hyv7g_tVv))        | Lists the users in your organization.                                                  | `users`                |
+| Groups (requires the ["Group Management" permission](https://help.safetyculture.com/en_us/1064273113-Hyv7g_tVv))      | Lists the groups in your organization.                                                 | `groups`               |
+| Group users (requires the ["Group Management" permission](https://help.safetyculture.com/en_us/1064273113-Hyv7g_tVv)) | Lists the users for each group.                                                        | `group_users`          |
+| Schedules                                                                                                             | Lists the schedules you have access to.                                                | `schedules`            |
+| Schedule assignees                                                                                                    | Lists the assignees for each schedule you have access to.                              | `schedule_assignees`   |
+| Schedule occurences                                                                                                   | Lists the completion history for schedules you have access to.                         | `schedule_occurences`  |
+| Actions (requires the ["Data Access" permission](https://help.safetyculture.com/en_us/1064470038-SynTJdtEw))          | Lists the actions in your organization.                                                | `actions`              |
+| Action assignees (requires the ["Data Access" permission](https://help.safetyculture.com/en_us/1064470038-SynTJdtEw)) | Lists the assignees for each action.                                                   | `action_assignees`     |
+| Issues                                                                                                                | List the issues                                                                        | `issues`               |
 
 The format keys can be used to specify the data set tables to export. If you want to see the schema for each data set for CSV and SQL exports, run the following command line:<br>`/.iauditor-exporter schema`
 
