@@ -4,7 +4,6 @@ The iAuditor Exporter can export the following organization-related data sets:
 * [Groups](#Groups): Lists the groups in your organization.
 * [Group users](#Group-users): Lists the users for each group.
 * [Activity log events](#Activity-log-events): Lists the organisation history of activity log events.
-* [Issues](#Issues): List the issues in your organization.
 
 ***
 
