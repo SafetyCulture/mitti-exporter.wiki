@@ -19,6 +19,7 @@
     *   [Organization](https://github.com/SafetyCulture/iauditor-exporter/wiki/Organization-data-sets)
     *   [Schedules](https://github.com/SafetyCulture/iauditor-exporter/wiki/Schedules-data-sets)
     *   [Actions](https://github.com/SafetyCulture/iauditor-exporter/wiki/Actions-data-sets)
+    *   [Issues](https://github.com/SafetyCulture/iauditor-exporter/wiki/Issues-data-sets)
 
 ### Power BI Guides
 

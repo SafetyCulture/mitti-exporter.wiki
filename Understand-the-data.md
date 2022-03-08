@@ -20,3 +20,5 @@ This section aims to help you understand the data output from the iAuditor Expor
   * [Actions](https://github.com/SafetyCulture/iauditor-exporter/wiki/Actions-data-sets)
     * [Actions](https://github.com/SafetyCulture/iauditor-exporter/wiki/Actions-data-sets#Actions)
     * [Action assignees](https://github.com/SafetyCulture/iauditor-exporter/wiki/Actions-data-sets#Action-assignees)
+  * [Issues](https://github.com/SafetyCulture/iauditor-exporter/wiki/Issues-data-sets)
+    * [Issues](https://github.com/SafetyCulture/iauditor-exporter/wiki/Issues-data-sets#Issues)
