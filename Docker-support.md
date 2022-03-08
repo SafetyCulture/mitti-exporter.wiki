@@ -32,7 +32,7 @@ $ docker pull ghcr.io/safetyculture/iauditor-exporter:latest
 ```shell
 $ docker images
 ```
-![docker image listing](https://drive.google.com/file/d/1iSvXbVZT510g4wypx8_NikmvsGpzH7OF/view?usp=sharing)
+![docker image listing ](https://ibb.co/N1snv0J)
 
 3. To share data between the  container and the host machine, we need to bind folders on the host to volumes on the container.
 We will create two sub-folder `export` and `config`  for the container to store all the export files and configuration files.
@@ -42,6 +42,7 @@ We will create two sub-folder `export` and `config`  for the container to store 
 $ mkdir export && mkdir config
 ```
 ![folder structure](https://drive.google.com/file/d/11QKTrRXLcahiYRANJm8st-xWXnNsu0Mt/view?usp=sharing)
+
 
 -   The `config` folder will house the iauditor-exporter.yaml, the file used to configure iAuditor Exporter.
 
