@@ -2,13 +2,14 @@
 
 ### [Run the iAuditor Exporter](https://github.com/SafetyCulture/iauditor-exporter/wiki/Run-the-iAuditor-Exporter)
 
-*   [Download](https://github.com/SafetyCulture/iauditor-exporter/wiki/Download-the-iAuditor-Exporter)
-*   [Configuration](https://github.com/SafetyCulture/iauditor-exporter/wiki/Configure-the-iAuditor-Exporter)
-*   [Update to new version](https://github.com/SafetyCulture/iauditor-exporter/wiki/Update-the-iAuditor-Exporter)
-*   [Database support](https://github.com/SafetyCulture/iauditor-exporter/wiki/Database-support)
-*   [Export data](https://github.com/SafetyCulture/iauditor-exporter/wiki/Export-data)
-*   [Scheduling Exports](https://github.com/SafetyCulture/iauditor-exporter/wiki/How-to-Schedule-Exports)
-*   [Errors](https://github.com/SafetyCulture/iauditor-exporter/wiki/Errors)
+* [Download](https://github.com/SafetyCulture/iauditor-exporter/wiki/Download-the-iAuditor-Exporter)
+* [Configuration](https://github.com/SafetyCulture/iauditor-exporter/wiki/Configure-the-iAuditor-Exporter)
+* [Update to new version](https://github.com/SafetyCulture/iauditor-exporter/wiki/Update-the-iAuditor-Exporter)
+* [Database support](https://github.com/SafetyCulture/iauditor-exporter/wiki/Database-support)
+* [Docker support](https://github.com/SafetyCulture/iauditor-exporter/wiki/Docker-support)
+* [Export data](https://github.com/SafetyCulture/iauditor-exporter/wiki/Export-data)
+* [Scheduling Exports](https://github.com/SafetyCulture/iauditor-exporter/wiki/How-to-Schedule-Exports)
+* [Errors](https://github.com/SafetyCulture/iauditor-exporter/wiki/Errors)
 
 ### [Understand the data](https://github.com/SafetyCulture/iauditor-exporter/wiki/Understand-the-data)
 
