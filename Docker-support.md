@@ -32,7 +32,7 @@ $ docker pull ghcr.io/safetyculture/iauditor-exporter:latest
 ```shell
 $ docker images
 ```
-![docker image listing ](https://ibb.co/N1snv0J)
+![docker image listing ](https://i.ibb.co/pQWJgvQ/a0deddce-5cf7-4bed-85a4-b09ec9284572.png)
 
 3. To share data between the  container and the host machine, we need to bind folders on the host to volumes on the container.
 We will create two sub-folder `export` and `config`  for the container to store all the export files and configuration files.
@@ -41,7 +41,7 @@ We will create two sub-folder `export` and `config`  for the container to store 
 ```
 $ mkdir export && mkdir config
 ```
-![folder structure](https://drive.google.com/file/d/11QKTrRXLcahiYRANJm8st-xWXnNsu0Mt/view?usp=sharing)
+![folder structure](https://i.ibb.co/VjP4Vtq/folder-1.jpg)
 
 
 -   The `config` folder will house the iauditor-exporter.yaml, the file used to configure iAuditor Exporter.
@@ -62,7 +62,7 @@ $ docker run -it \
     configure \
       --config-path /config/iauditor-exporter.yaml
 ```
-![alt text](blob:https://safetyculture.atlassian.net/e62bd0e1-35f9-459c-9276-6653d2e60d97#media-blob-url=true&id=0904d7e7-e545-4d88-a036-f697961380f5&collection=contentId-2677801324&contextId=2677801324&mimeType=image%2Fpng&name=image-20220218-050848.png&size=568186&width=1320&height=432&alt=)
+![alt text](https://i.ibb.co/6vmJMKT/e62bd0e1-35f9-459c-9276-6653d2e60d97.png)
 
 
 In the step 4 command, 
@@ -98,7 +98,7 @@ For this step, we are connecting the iAuditor Exporter container to our database
 ```shell
 $ docker inspect postgresdb -f "{{json .NetworkSettings.Networks }}"
 ```
-![alt text](blob:https://safetyculture.atlassian.net/512451d9-64de-4692-a16a-df7832a2dcda#media-blob-url=true&id=b66066f4-9d67-42e1-ab2e-bc13c7ab78da&collection=contentId-2677801324&contextId=2677801324&mimeType=image%2Fpng&name=dbcbbfc9-386d-4dfe-8656-9d20dd7f2701.png&size=260215&width=1287&height=194&alt=)
+![alt text](https://i.ibb.co/2kGYF89/dbcbbfc9-386d-4dfe-8656-9d20dd7f2701.png)
 
 In this command, `docker inspect` returns information of Docker objects, in this case, the ‘postgresdb’ instance’s IP Address. The -f parameter format the output display on the network settings.
 
