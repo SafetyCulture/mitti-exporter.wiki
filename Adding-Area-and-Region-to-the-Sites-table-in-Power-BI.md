@@ -39,17 +39,19 @@ in
 
 ## Optional: Adding Area, Region, State and Country to the Sites table
 * Return to report view and select the `sites` table
-* Add 4 measures in your `sites` table and enter these DAX expression for each one: 
+* Add 4 measures in your `sites` table and enter these DAX expressions (one expression per measure) for each one: 
 
 `m. Area = CALCULATE(SELECTEDVALUE(area_region[name]), FILTER(area_region, area_region[type] = "area"))`
 `m. Region = CALCULATE(SELECTEDVALUE(area_region[name]), FILTER(area_region, area_region[type] = "region"))`
-`m. Region = CALCULATE(SELECTEDVALUE(area_region[name]), FILTER(area_region, area_region[type] = "region"))`
-* Add a column and enter this expression: 
+`m. Country = CALCULATE(SELECTEDVALUE(area_region[name]), FILTER(area_region, area_region[type] = "country"))`
+`m. State = CALCULATE(SELECTEDVALUE(area_region[name]), FILTER(area_region, area_region[type] = "state"))`
+
+* Add 4 new columns and enter these expressions (one expression per column, feel free to rename the columns to whatever you'd like): 
 
 `Area = [m. Area]`
-* Add another column and enter this expression: 
-
 `Region = [m. Region]`
+`State = [m. State]`
+`Country = [m. Country]`
 
 
 You should now have a fully populated Site, Area, and Region table. 
