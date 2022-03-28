@@ -62,4 +62,4 @@ in
 
 
 
-You should now have a fully populated Site, Area, and Region table. 
+You should now have a fully populated Sites table. 
