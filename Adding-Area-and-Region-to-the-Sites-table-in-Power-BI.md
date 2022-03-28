@@ -37,13 +37,12 @@ in
 * Open the relationship view (third icon down on the far left)
 * Create a relationship between `parent_location_id` of your new table with `site_id` of the `sites` table. 
 
-## Optional: Adding Area and Region to the Sites table
+## Optional: Adding Area, Region, State and Country to the Sites table
 * Return to report view and select the `sites` table
-* Add a new measure in your `sites` table and enter this DAX expression: 
+* Add 4 measures in your `sites` table and enter these DAX expression for each one: 
 
 `m. Area = CALCULATE(SELECTEDVALUE(area_region[name]), FILTER(area_region, area_region[type] = "area"))`
-* Add another measure, this time use this expression: 
-
+`m. Region = CALCULATE(SELECTEDVALUE(area_region[name]), FILTER(area_region, area_region[type] = "region"))`
 `m. Region = CALCULATE(SELECTEDVALUE(area_region[name]), FILTER(area_region, area_region[type] = "region"))`
 * Add a column and enter this expression: 
 
