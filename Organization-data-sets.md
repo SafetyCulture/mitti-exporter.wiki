@@ -17,6 +17,8 @@ The iAuditor Exporter can export the following organization-related data sets:
 | organisation_id | The unique identifier of the iAuditor organization.                                                      | `role_e07b6ac0...182f65d9`         | `string`      |
 | exported_at     | The date and time the sites data set table was exported via the iAuditor Exporter in the local timezone. | `2021-03-04T13:06:29.599871+11:00` | `datetime`    |
 | deleted         | The indicator for whether a site has been deleted or not.                                                | `TRUE` or `FALSE`                  | `boolean`     |
+| meta_label      | The label of this site in the hierarchy.                                                                 | `location`, `area`, `region`, `state`, `country` | `string`     |
+| parent_id       | The ID of the parent site.                                                                 | `location_000f85e9...2eb97a8b` | `string`     |
 
 ### Users
 
@@ -63,5 +65,4 @@ The iAuditor Exporter can export the following organization-related data sets:
 | metadata        | Custom metadata of the event. [Full list of metadata for different types of events](https://safetyculture.atlassian.net/wiki/spaces/BI/pages/2577891826/Organisation+History+events).            | `{"assignee_id": "user_f75e9fbcb5ae41ab8e527386deeb9096","removed_user_id": "user_d8fd86d6020a4778b5126c0b463e6371","role_id": "role_0f1e2f46980f43189bc6105f6d1738aa","role_type": "org"}` | `json object` |
 | remote_ip       | The IP address of the user that triggered event.                                                                                                                                                 | `220.244.53.1`                                                                                                                                                                              | `string`      |
 | initiator       | The type of initiator that triggered the event. [More information](https://safetyculture.atlassian.net/wiki/spaces/BI/pages/2577891826/Organisation+History+events).                             | `INITIATOR_USER`                                                                                                                                                                            | `string`      |
-
 
