@@ -18,7 +18,7 @@ The iAuditor Exporter can export the following inspection-related data sets:
 |score|The score achieved for an inspection.|`90`|`float`|
 |max_score|The maximum achievable score for an inspection|`100`|`float`|
 |score_percentage|The score percentage achieved for an inspection. The percentage is represented in full, so 100% is shown as `100`. Depending on the tool you use, you may want to divide this column by 100 to render the data as percentages.|`90`|`float`|
-|duration|The time taken to conduct an inspection, represented in seconds. Please note that [inspection duration is only recorded on the iAuditor mobile app](https://help.safetyculture.com/1478688895-SJDXSvtVw).|`240`|`string`|
+|duration|The time taken to conduct an inspection, represented in seconds.|`240`|`string`|
 |template_id|The unique identifier of an inspection's template.|`role_71614857...02eb3130`|`string`|
 |organisation_id|The unique identifier of the iAuditor organization.|`role_e07b6ac0...182f65d9`|`string`|
 |template_name|The name or title of an inspection's template.|`Health & Safety Inspection Report`|`string`|
