@@ -39,6 +39,7 @@ The iAuditor Exporter can export the following inspection-related data sets:
 |latitude|The latitude coordinates of an inspection's location.|`-33.8858808`|`string`|
 |longitude|The longitude coordinates of an inspection's location.|`151.2116917`|`string`|
 |web_report_link|The URL of an inspection report. Depending on your configuration, the links are either private (requires log in to iAuditor) or [public](https://help.safetyculture.com/en_us/1063814672-BkzsulyUv).|`https://app.safetyculture.io/report`<br>`/audit/audit_a5450a00...8c301490`<br>or<br>`https://app.safetyculture.io/report`<br>`/public/audit/8b5965a4...e820fe78`|`string`|
+|deleted|The longitude coordinates of an inspection's location.|`151.2116917`|`string`|
 
 ## Inspection items
 
@@ -73,4 +74,4 @@ The iAuditor Exporter can export the following inspection-related data sets:
 |mandatory|The indicator for whether an item is mandatory or not. iAuditor allows questions to be [marked as mandatory](https://help.safetyculture.com/en_us/1064109300-Hkcb4uFEw) so that an inspection can only be completed once all mandatory questions have been answered.|`TRUE` or `FALSE`|`boolean`|
 |inactive|The indicator for whether an item is inactive or not. This could include questions that are nested under [Logic fields (smartfields)](https://help.safetyculture.com/1063912808-Hyoj7dFEP), where items nested under a Logic field that hasn't been triggered are considered inactive.|`TRUE` or `FALSE`|`boolean`|
 |location_latitude|The latitude coordinates of a location question response.|`-33.8858808`|`string`|
-|location_longitude|The longitude coordinates of a location question response.|`151.2116917`|`string`|
+|deleted|The indicator for whether an inspection is deleted or not.|`TRUE` or `FALSE`|`boolean`|
