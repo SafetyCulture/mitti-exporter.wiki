@@ -4,7 +4,7 @@ The data columns listed in each data set's table are in the same order they appe
 
 The following chart details the relationship between the available data sets:
 
-![data-relationships](https://raw.githubusercontent.com/SafetyCulture/iauditor-exporter/main/docs/assets/relationships.png)
+![iauditor-data-export-relations-transparent](https://user-images.githubusercontent.com/54574999/178381095-fd506d33-9e86-4af0-9bd7-7758f5219288.png)
 
 ***
 
