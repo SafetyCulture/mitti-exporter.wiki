@@ -73,6 +73,7 @@ export:
   path: ./export/
   site:
     include_deleted: false
+    include_full_hierarchy: false
   tables: []
   template_ids: []
 report:
