@@ -94,7 +94,7 @@ async fetchInspections() {
 
   let path = `/feed/inspections?modified_after=${lastModifiedAt.toISOString()}`
 
-  while(url) {
+  while(path) {
     const response = await get(`https://api.safetyculture.io${path}`);
     await store.saveRows(response.data);
 
