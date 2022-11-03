@@ -1,1 +1,1 @@
-# Documentation can now be found at https://developer.safetyculture.com/docs/iauditor-exporter
+# Documentation can now be found at https://developer.safetyculture.com/docs/safetyculture-exporter
